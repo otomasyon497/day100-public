@@ -1,6 +1,6 @@
 export type HudKey = {t: number; money: number; health: number; food: number};
 export type DocItem = {type: 'doc'; t0: number; t1: number; img: string; caption: string; credit: string; ar?: number};
-export type TodayItem = {type: 'today'; t0: number; t1: number; then: string; now: string; year?: string};
+export type TodayItem = {type: 'today'; t0: number; t1: number; then: string; now: string; year?: string; top?: number};
 export type DecisionItem = {type: 'decision'; t0: number; t1: number; n: number; a: string; b: string};
 export type DiaryItem = {type: 'diary'; t0: number; t1: number; day: number; date: string; note: string};
 export type ScoreItem = {

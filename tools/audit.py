@@ -76,6 +76,7 @@ if (P / "timing.json").exists():
                 if a is not b and b["type"] != "today" and a["t0"] < b["t1"] - .05 and b["t0"] < a["t1"] - .05 and a["t0"] <= b["t0"]:
                     out.append(f"overlay {a['type']} at {a['t0']:.1f}s overlaps {b['type']} at {b['t0']:.1f}s")
 
+TITLES = [(x["t0"], x["t1"]) for x in tl.shots if x["spec"].get("kind") == "title"] if (P / "timing.json").exists() else []
 # video checks: holds and static stretches
 mp4 = next((P / "out").glob("*.mp4"), None) if (P / "out").exists() else None
 if mp4:
@@ -104,7 +105,8 @@ if mp4:
             if m[j]:
                 k2 = j
                 while k2 + 1 < len(m) and m[k2 + 1]: k2 += 1
-                if (k2 - j + 1) / fps >= (.5 if name.startswith("empty") else .25): out.append(f"video {int(j / fps // 60)}:{j / fps % 60:04.1f}: {name} for {(k2 - j + 1) / fps:.1f} s")
+                inside_title = any(a_ - .3 <= j / fps <= b_ for a_, b_ in TITLES)  # spoken title cards are black on purpose
+                if (k2 - j + 1) / fps >= (.5 if name.startswith("empty") else .25) and not inside_title: out.append(f"video {int(j / fps // 60)}:{j / fps % 60:04.1f}: {name} for {(k2 - j + 1) / fps:.1f} s")
                 j = k2 + 1
             else: j += 1
     # contact sheets of the whole video, 2 frames a second with the time under each, for the frame-by-frame review

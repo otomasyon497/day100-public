@@ -9,7 +9,7 @@ export const Today: React.FC<{it: TodayItem; t: number}> = ({it, t}) => {
   const strike = prog(t, it.t0 + 0.6, 0.3);
   const now = outBack(prog(t, it.t0 + 0.9, 0.4), 2.0);
   return (
-    <div style={{position: 'absolute', left: 0, right: 0, top: 790, display: 'flex', justifyContent: 'center', opacity: k}}>
+    <div style={{position: 'absolute', left: 0, right: 0, top: it.top ?? 790, display: 'flex', justifyContent: 'center', opacity: k}}>
       <div style={{display: 'flex', alignItems: 'center', gap: 26, background: C.panel, border: `4px solid ${C.ink}`, borderRadius: 26,
         padding: '18px 34px', transform: `translateY(${lerp(80, 0, enter)}px)`, boxShadow: '0 12px 28px rgba(0,0,0,0.4)'}}>
         <div style={{position: 'relative'}}>
