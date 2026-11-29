@@ -24,7 +24,7 @@ export const ThenNow: React.FC<{it: ThenNowItem; t: number}> = ({it, t}) => {
   const kb = lerp(1, 1.06, prog(t, it.t0, it.t1 - it.t0));
   return (
     <AbsoluteFill style={{opacity: k}}>
-      <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 50%, rgba(10,14,30,0.55), rgba(10,14,30,0.85))'}} />
+      <AbsoluteFill style={{background: 'radial-gradient(circle at 50% 50%, rgba(10,14,30,0.94), rgba(10,14,30,0.99))'}} />
       <Frame img={it.a} tag={it.la} color={C.gold} x={110} rot={-3} u={ua} kb={kb} />
       <Frame img={it.b} tag={it.lb} color="#8FE07A" x={1010} rot={2.5} u={ub} kb={kb} />
       <div style={{position: 'absolute', left: 0, right: 0, top: 860, textAlign: 'center', fontFamily: F.marker, fontSize: 56, color: '#FFF6DC',

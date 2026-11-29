@@ -3258,30 +3258,11 @@
     "lb": "TODAY",
     "at": 0.05,
     "at_b": "same",
-    "caption": "DAWSON CITY, YUKON",
+    "caption": "DAWSON CITY: ABOUT 1,500 PEOPLE TODAY",
     "credit": "Left: Eric A. Hegg, 1898, public domain. Right: Arthur Chapman, CC BY 2.0"
    },
    "s": [
     204,
-    205
-   ],
-   "day": 100
-  },
-  {
-   "kind": "counter",
-   "value": {
-    "from": 18000,
-    "to": 1500,
-    "at": "fifteen"
-   },
-   "caption": "PEOPLE IN DAWSON TODAY",
-   "icon": "house",
-   "compare": {
-    "text": "STREETS: STILL DIRT",
-    "icon": "warning",
-    "at": "dirt"
-   },
-   "s": [
     206
    ],
    "day": 100
