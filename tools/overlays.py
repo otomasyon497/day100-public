@@ -38,7 +38,7 @@ for sh in tl.shots:
         items.append(dict(type="doc", t0=cue(sh, dc.get("at"), .1), t1=t1, img=dc["img"], caption=dc["caption"], credit=dc["credit"],
                           ar=round(im.width() / im.height(), 4)))
     if sp.get("today"):
-        td = sp["today"]; a = cue(sh, td.get("at"), .3); items.append(dict(type="today", t0=a, t1=min(t1, a + 4.0), then=td["then"], now=td["now"]))
+        td = sp["today"]; a = cue(sh, td.get("at"), .3); items.append(dict(type="today", t0=a, t1=min(t1, a + 4.0), then=td["then"], now=td["now"], year=str(story.get("year", 1849))))
     if sp.get("decision"):
         dd = sp["decision"]; items.append(dict(type="decision", t0=t0, t1=t1, n=dd["n"], a=dd["a"], b=dd["b"]))
     if sp.get("diary"):

@@ -1,6 +1,7 @@
 {
  "title": "I Survived 100 Days in the Klondike Gold Rush",
  "mood": "tense",
+ "year": 1898,
  "cast": {
   "eli": {
    "skin": "light",
@@ -660,7 +661,7 @@
      "y": 300
     }
    ],
-   "vehicle": "ship",
+   "vehicle": "walker",
    "at": "mountains",
    "labels": [
     {
@@ -960,6 +961,7 @@
      "y": 340
     }
    ],
+   "vehicle": "walker",
    "at": "ways",
    "s": [
     51
@@ -990,7 +992,7 @@
     {
      "text": "CHILKOOT PASS",
      "at": "Chilkoot",
-     "x": 1440,
+     "x": 700,
      "y": 330,
      "color": "lime"
     }
@@ -1031,7 +1033,13 @@
      "id": "eli",
      "x": 640,
      "emotion": "tired",
-     "pose": "hold"
+     "pose": "hold",
+     "beats": [
+      {
+       "at": 0.5,
+       "pose": "idle"
+      }
+     ]
     },
     {
      "id": "packer",
@@ -1201,12 +1209,12 @@
    "icons": [
     {
      "name": "money",
-     "label": "CARD GAMES",
+     "label": "CARDS",
      "at": "card"
     },
     {
      "name": "book",
-     "label": "FAKE OFFICES",
+     "label": "FAKES",
      "at": "fake"
     },
     {
@@ -1231,7 +1239,13 @@
      "id": "clerk",
      "x": 700,
      "emotion": "greedy",
-     "pose": "explain"
+     "pose": "explain",
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
     },
     {
      "id": "eli",
@@ -1256,6 +1270,7 @@
    "who": "clerk",
    "set": "office",
    "era": "old",
+   "calendar": "MAR 1898",
    "time": "night",
    "emotion": "smug",
    "side": "right",
@@ -1308,13 +1323,13 @@
    "kind": "versus",
    "left": {
     "who": "eli",
-    "title": "CHILKOOT ON FOOT",
+    "title": "CHILKOOT",
     "emotion": "tired",
     "at": "Chilkoot"
    },
    "right": {
     "who": "eli",
-    "title": "WHITE PASS HORSE",
+    "title": "WHITE PASS",
     "emotion": "happy",
     "at": "horse"
    },
@@ -1370,7 +1385,13 @@
      "x": 700,
      "emotion": "sad",
      "pose": "explain",
-     "talk": true
+     "talk": true,
+     "beats": [
+      {
+       "at": 0.7,
+       "pose": "idle"
+      }
+     ]
     },
     {
      "id": "eli",
@@ -1524,7 +1545,13 @@
      "x": 1500,
      "emotion": "tired",
      "pose": "hold",
-     "face": -0.8
+     "face": -0.8,
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
     }
    ],
    "labels": [
@@ -1570,6 +1597,7 @@
      "y": 360
     }
    ],
+   "vehicle": "walker",
    "at": "walked",
    "labels": [
     {
@@ -2042,7 +2070,13 @@
      "id": "mountie",
      "x": 700,
      "emotion": "confident",
-     "pose": "hold"
+     "pose": "hold",
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
     },
     {
      "id": "eli",
@@ -2184,14 +2218,26 @@
      "id": "eli",
      "x": 700,
      "emotion": "angry",
-     "pose": "push"
+     "pose": "push",
+     "beats": [
+      {
+       "at": 0.7,
+       "pose": "idle"
+      }
+     ]
     },
     {
      "id": "tom",
      "x": 1240,
      "emotion": "angry",
      "pose": "push",
-     "face": -0.7
+     "face": -0.7,
+     "beats": [
+      {
+       "at": 0.7,
+       "pose": "idle"
+      }
+     ]
     }
    ],
    "lower_third": {
@@ -2948,7 +2994,7 @@
      "name": "shopping",
      "label": "CLOTH",
      "at": "cloth",
-     "text": "CLOTH",
+     "text": "SALE",
      "top": "SOLD"
     },
     {
@@ -3032,7 +3078,13 @@
      "id": "eli",
      "x": 760,
      "emotion": "smug",
-     "pose": "present"
+     "pose": "present",
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
     },
     {
      "id": "miner",
@@ -3245,19 +3297,20 @@
    "day": 100
   },
   {
-   "kind": "versus",
-   "left": {
-    "who": "eli",
-    "title": "A",
-    "emotion": "happy",
-    "at": "three"
-   },
-   "right": {
-    "who": "eli",
-    "title": "B",
-    "emotion": "smug",
-    "at": "comments"
-   },
+   "kind": "icon",
+   "time": "day",
+   "icons": [
+    {
+     "name": "target",
+     "label": "3 CHOICES",
+     "at": "three"
+    },
+    {
+     "name": "phone",
+     "label": "COMMENT A OR B",
+     "at": "comments"
+    }
+   ],
    "s": [
     210
    ],
@@ -3301,7 +3354,7 @@
      "y": 380
     }
    ],
-   "vehicle": "car",
+   "vehicle": "wagon",
    "at": "Oregon",
    "labels": [
     {
