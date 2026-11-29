@@ -33,7 +33,7 @@ for sh in tl.shots:
                           ar=round(im.width() / im.height(), 4)))
     if sp.get("today"):
         td = sp["today"]; a = cue(sh, td.get("at"), .3); items.append(dict(type="today", t0=a, t1=min(t1, a + 4.0), then=td["then"], now=td["now"], year=str(story.get("year", 1849)),
-                                                                                top=110 if sp.get("kind") == "table" else 790))  # off the receipt's TOTAL line
+                                                                                side="right" if sp.get("kind") == "table" else "center"))  # beside a receipt, never over its lines
     if sp.get("decision"):
         dd = sp["decision"]; items.append(dict(type="decision", t0=t0, t1=t1, n=dd["n"], a=dd["a"], b=dd["b"]))
     if sp.get("diary"):
