@@ -32,6 +32,8 @@ for sh in tl.shots:
         for i, L in enumerate(sp["labels"]):
             right = L["x"] > 900 if L.get("x") is not None else dx
             if right and i % 4 in (0, 3) and L.get("y", 0) < 520: hide.append([cue(sh, L.get("at"), .25 + .2 * i) - .2, t1])
+    # a shot can ask the HUD to step aside from a cue word on (map labels near the top right)
+    if sp.get("hud_hide"): hide.append([cue(sh, sp["hud_hide"] if isinstance(sp["hud_hide"], str) else None, 0.0) - .2, t1])
     if sp.get("day") and (not days or days[-1]["day"] != sp["day"]): days.append({"t": t0, "day": sp["day"]})
     if sp.get("doc"):
         dc = sp["doc"]; im = skia.Image.open(str(OVL / "public" / dc["img"]))
