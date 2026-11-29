@@ -80,3 +80,4 @@ jobs:
             videos/${{ inputs.slug }}/work/ovl_sheet_*.jpg
             videos/${{ inputs.slug }}/work/overlays.json
             videos/${{ inputs.slug }}/work/audit*
+            videos/${{ inputs.slug }}/work/full_*.jpg

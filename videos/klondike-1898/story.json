@@ -208,14 +208,8 @@
      "id": "eli",
      "x": 960,
      "emotion": "smile",
-     "pose": "wave",
-     "talk": true,
-     "beats": [
-      {
-       "at": 0.55,
-       "pose": "idle"
-      }
-     ]
+     "pose": "idle",
+     "talk": true
     }
    ],
    "labels": [
@@ -285,10 +279,14 @@
      "id": "eli",
      "x": 1520,
      "emotion": "calm",
-     "pose": "present_left",
+     "pose": "idle",
      "beats": [
       {
-       "at": 0.4,
+       "at": "+0.7",
+       "pose": "present_left"
+      },
+      {
+       "at": "+2.4",
        "pose": "idle"
       }
      ]
@@ -299,7 +297,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:ChilkootPass_steps.jpg",
     "caption": "STAMPEDERS ON THE CHILKOOT PASS, 1898",
     "credit": "George G. Cantwell, 1898. Public domain",
-    "at": 0.12
+    "at": "+0.3"
    },
    "s": [
     9,
@@ -323,8 +321,17 @@
    "day": 1
   },
   {
-   "kind": "skyline",
+   "kind": "wide",
+   "set": "frontier",
    "time": "dusk",
+   "signs": [
+    "DRY GOODS",
+    "BANK",
+    "HOTEL",
+    "SHIPPING"
+   ],
+   "tents": false,
+   "chars": [],
    "tag": "SEATTLE · JULY 1897",
    "s": [
     15
@@ -363,7 +370,14 @@
    "kind": "crowd",
    "count": 28,
    "emotion": "excited",
-   "set": "street",
+   "set": "frontier",
+   "signs": [
+    "SHIPPING",
+    "DOCK",
+    "",
+    "STEAMSHIP CO."
+   ],
+   "tents": false,
    "at": "waiting",
    "s": [
     17
@@ -403,9 +417,15 @@
   },
   {
    "kind": "wide",
-   "set": "street",
+   "set": "frontier",
    "time": "day",
-   "shop": "DOCK",
+   "signs": [
+    "SHIPPING",
+    "DOCK",
+    "",
+    "STEAMSHIP CO."
+   ],
+   "tents": false,
    "chars": [
     {
      "id": "miner",
@@ -489,10 +509,14 @@
      "id": "eli",
      "x": 1520,
      "emotion": "excited",
-     "pose": "present_left",
+     "pose": "idle",
      "beats": [
       {
-       "at": 0.4,
+       "at": "+0.7",
+       "pose": "present_left"
+      },
+      {
+       "at": "+2.4",
        "pose": "idle"
       }
      ]
@@ -503,7 +527,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Passengers_aboard_the_SS_PORTLAND,_ca_1897_(TRANSPORT_545).jpg",
     "caption": "PASSENGERS ON THE SS PORTLAND, c. 1897",
     "credit": "Unknown photographer. Public domain",
-    "at": 0.12
+    "at": "+0.3"
    },
    "s": [
     23
@@ -518,7 +542,7 @@
     "at": "hundred"
    },
    "caption": "PEOPLE SET OFF FOR THE YUKON",
-   "icon": "target",
+   "icon": "pickaxe",
    "s": [
     24
    ],
@@ -567,8 +591,15 @@
   },
   {
    "kind": "walk",
-   "set": "street",
+   "set": "frontier",
    "time": "day",
+   "signs": [
+    "FURNITURE",
+    "PAWN SHOP",
+    "BANK",
+    "HOTEL"
+   ],
+   "tents": false,
    "chars": [
     {
      "id": "eli",
@@ -741,17 +772,17 @@
    "time": "day",
    "icons": [
     {
-     "name": "house",
+     "name": "tent",
      "label": "TENT",
      "at": "tent"
     },
     {
-     "name": "target",
+     "name": "pickaxe",
      "label": "TOOLS",
      "at": "tools"
     },
     {
-     "name": "gift",
+     "name": "coat",
      "label": "CLOTHES",
      "at": "clothes"
     }
@@ -863,15 +894,16 @@
    ],
    "props": [
     {
-     "icon": "gift",
+     "icon": "sack",
      "x": 420,
      "y": 820,
      "s": 0.8,
      "at": "goods"
     },
     {
-     "icon": "gift",
-     "x": 640,
+     "icon": "sack",
+     "text": "BEANS",
+     "x": 680,
      "y": 860,
      "s": 0.7,
      "at": "beach"
@@ -1090,12 +1122,13 @@
    "time": "day",
    "icons": [
     {
-     "name": "car",
+     "name": "horse",
      "label": "HORSES",
      "at": "horses"
     },
     {
-     "name": "heart",
+     "name": "sack",
+     "text": "0 LB",
      "label": "NO CARRYING",
      "at": "carrying"
     }
@@ -1108,8 +1141,14 @@
   },
   {
    "kind": "walk",
-   "set": "street",
+   "set": "frontier",
    "time": "dusk",
+   "signs": [
+    "SALOON",
+    "OUTFITTERS",
+    "HOTEL",
+    "SALOON"
+   ],
    "chars": [
     {
      "id": "eli",
@@ -1122,8 +1161,16 @@
    "day": 4
   },
   {
-   "kind": "skyline",
+   "kind": "wide",
+   "set": "frontier",
    "time": "dusk",
+   "signs": [
+    "SALOON",
+    "DANCE HALL",
+    "OUTFITTERS",
+    "SALOON"
+   ],
+   "chars": [],
    "tag": "SKAGWAY · 1898",
    "labels": [
     {
@@ -1139,9 +1186,14 @@
   },
   {
    "kind": "wide",
-   "set": "street",
+   "set": "frontier",
    "time": "night",
-   "shop": "SALOON",
+   "signs": [
+    "JEFF SMITH'S PARLOR",
+    "SALOON",
+    "",
+    "TELEGRAPH"
+   ],
    "chars": [
     {
      "id": "soapy",
@@ -1182,10 +1234,14 @@
      "id": "eli",
      "x": 1520,
      "emotion": "smug",
-     "pose": "present_left",
+     "pose": "idle",
      "beats": [
       {
-       "at": 0.4,
+       "at": "+0.7",
+       "pose": "present_left"
+      },
+      {
+       "at": "+2.4",
        "pose": "idle"
       }
      ]
@@ -1196,7 +1252,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Soapy_Smith_1898c.jpg",
     "caption": "JEFFERSON 'SOAPY' SMITH, 1898",
     "credit": "Library of Congress. Public domain",
-    "at": 0.12
+    "at": "+0.3"
    },
    "s": [
     64
@@ -1218,7 +1274,7 @@
      "at": "fake"
     },
     {
-     "name": "phone",
+     "name": "telegraph",
      "label": "TELEGRAPH",
      "at": "telegraph"
     }
@@ -1287,7 +1343,7 @@
   {
    "kind": "closeup",
    "who": "eli",
-   "set": "street",
+   "set": "frontier",
    "time": "night",
    "emotion": "embarrassed",
    "pose": "facepalm",
@@ -1468,13 +1524,7 @@
      "id": "eli",
      "x": 960,
      "emotion": "happy",
-     "pose": "point",
-     "beats": [
-      {
-       "at": 0.55,
-       "pose": "idle"
-      }
-     ]
+     "pose": "idle"
     }
    ],
    "labels": [
@@ -1699,10 +1749,14 @@
      "id": "eli",
      "x": 1520,
      "emotion": "shocked",
-     "pose": "present_left",
+     "pose": "idle",
      "beats": [
       {
-       "at": 0.4,
+       "at": "+0.7",
+       "pose": "present_left"
+      },
+      {
+       "at": "+2.4",
        "pose": "idle"
       }
      ]
@@ -1713,7 +1767,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Scales_and_summit_of_Chilkoot_Pass,_1898_(MOHAI_7249).jpg",
     "caption": "THE SCALES AND THE SUMMIT, CHILKOOT, 1898",
     "credit": "Eric A. Hegg, 1898. Public domain",
-    "at": 0.12
+    "at": "+0.3"
    },
    "s": [
     95
@@ -1728,7 +1782,7 @@
     "at": "Fifteen"
    },
    "caption": "STEPS IN THE ICE",
-   "icon": "target",
+   "icon": "pickaxe",
    "s": [
     96
    ],
@@ -1962,10 +2016,14 @@
      "id": "eli",
      "x": 1520,
      "emotion": "sad",
-     "pose": "present_left",
+     "pose": "idle",
      "beats": [
       {
-       "at": 0.4,
+       "at": "+0.7",
+       "pose": "present_left"
+      },
+      {
+       "at": "+2.4",
        "pose": "idle"
       }
      ]
@@ -1976,7 +2034,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Approach_to_Chilkoot_Pass_depicting_aftermath_of_the_April_3,_1898_snowslide,_Alaska_(HEGG_552).jpeg",
     "caption": "AFTER THE PALM SUNDAY SLIDE, APRIL 1898",
     "credit": "Eric A. Hegg, 1898. Public domain",
-    "at": 0.12
+    "at": "+0.3"
    },
    "s": [
     118,
@@ -2007,13 +2065,7 @@
      "id": "eli",
      "x": 960,
      "emotion": "calm",
-     "pose": "present",
-     "beats": [
-      {
-       "at": 0.55,
-       "pose": "idle"
-      }
-     ]
+     "pose": "idle"
     }
    ],
    "labels": [
@@ -2148,26 +2200,31 @@
    "day": 41
   },
   {
-   "kind": "closeup",
-   "who": "eli",
+   "kind": "wide",
    "set": "mountain",
    "variant": "lake",
    "time": "day",
    "ice": 1,
-   "emotion": "shocked",
-   "pose": "shrug",
-   "side": "left",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1300,
+     "emotion": "shocked",
+     "pose": "shrug",
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "tag": "LAKE BENNETT · APRIL 1898",
    "labels": [
     {
      "text": "NO BOATS",
      "at": "boats",
      "color": "cream"
-    }
-   ],
-   "beats": [
-    {
-     "at": 0.6,
-     "pose": "idle"
     }
    ],
    "s": [
@@ -2185,10 +2242,14 @@
      "id": "eli",
      "x": 1520,
      "emotion": "calm",
-     "pose": "present_left",
+     "pose": "idle",
      "beats": [
       {
-       "at": 0.4,
+       "at": "+0.7",
+       "pose": "present_left"
+      },
+      {
+       "at": "+2.4",
        "pose": "idle"
       }
      ]
@@ -2199,7 +2260,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Building_boats_on_Lake_Bennett,_British_Columbia,_1898_(CURTIS_722).jpeg",
     "caption": "BUILDING BOATS AT LAKE BENNETT, 1898",
     "credit": "Asahel Curtis, 1898. Public domain",
-    "at": 0.12
+    "at": "+0.3"
    },
    "s": [
     138,
@@ -2361,10 +2422,14 @@
      "id": "eli",
      "x": 1520,
      "emotion": "excited",
-     "pose": "present_left",
+     "pose": "idle",
      "beats": [
       {
-       "at": 0.4,
+       "at": "+0.7",
+       "pose": "present_left"
+      },
+      {
+       "at": "+2.4",
        "pose": "idle"
       }
      ]
@@ -2375,7 +2440,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Bennett_on_Bennett_Lake,_British_Columbia,_May_30,_1898_(HEGG_415).jpeg",
     "caption": "LAKE BENNETT, MAY 30, 1898",
     "credit": "Eric A. Hegg, 1898. Public domain",
-    "at": 0.12
+    "at": "+0.3"
    },
    "s": [
     147
@@ -2498,10 +2563,14 @@
      "id": "eli",
      "x": 1520,
      "emotion": "nervous",
-     "pose": "present_left",
+     "pose": "idle",
      "beats": [
       {
-       "at": 0.4,
+       "at": "+0.7",
+       "pose": "present_left"
+      },
+      {
+       "at": "+2.4",
        "pose": "idle"
       }
      ]
@@ -2512,7 +2581,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Small_boat_navigating_the_upper_end_of_Miles_Canyon_on_the_Yukon_River,_Yukon_Territory,_1898_(HEGG_359).jpeg",
     "caption": "A SMALL BOAT ENTERS MILES CANYON, 1898",
     "credit": "Eric A. Hegg, 1898. Public domain",
-    "at": 0.12
+    "at": "+0.3"
    },
    "s": [
     154
@@ -2700,8 +2769,16 @@
    "day": 92
   },
   {
-   "kind": "skyline",
+   "kind": "wide",
+   "set": "frontier",
    "time": "day",
+   "signs": [
+    "SALOON",
+    "DAWSON HOTEL",
+    "N.A.T. & T. CO.",
+    "BANK"
+   ],
+   "chars": [],
    "tag": "DAWSON CITY · 1898",
    "labels": [
     {
@@ -2725,10 +2802,14 @@
      "id": "eli",
      "x": 1520,
      "emotion": "excited",
-     "pose": "present_left",
+     "pose": "idle",
      "beats": [
       {
-       "at": 0.4,
+       "at": "+0.7",
+       "pose": "present_left"
+      },
+      {
+       "at": "+2.4",
        "pose": "idle"
       }
      ]
@@ -2739,7 +2820,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Front_St,_Dawson,_Yukon_Territory,_June_1898_(HEGG_400).jpeg",
     "caption": "FRONT STREET, DAWSON CITY, JUNE 1898",
     "credit": "Eric A. Hegg, 1898. Public domain",
-    "at": 0.12
+    "at": "+0.3"
    },
    "s": [
     171
@@ -2749,7 +2830,7 @@
   {
    "kind": "closeup",
    "who": "eli",
-   "set": "street",
+   "set": "frontier",
    "time": "day",
    "emotion": "thinking",
    "side": "right",
@@ -2879,7 +2960,7 @@
   {
    "kind": "closeup",
    "who": "eli",
-   "set": "street",
+   "set": "frontier",
    "time": "dusk",
    "emotion": "sad",
    "side": "left",
@@ -2909,9 +2990,14 @@
   },
   {
    "kind": "wide",
-   "set": "street",
+   "set": "frontier",
    "time": "day",
-   "shop": "HOTEL",
+   "signs": [
+    "ROADHOUSE",
+    "SALOON",
+    "FAIRVIEW HOTEL",
+    "ASSAY OFFICE"
+   ],
    "chars": [
     {
      "id": "belinda",
@@ -2946,10 +3032,14 @@
      "id": "eli",
      "x": 1520,
      "emotion": "smile",
-     "pose": "present_left",
+     "pose": "idle",
      "beats": [
       {
-       "at": 0.4,
+       "at": "+0.7",
+       "pose": "present_left"
+      },
+      {
+       "at": "+2.4",
        "pose": "idle"
       }
      ]
@@ -2960,7 +3050,7 @@
     "url": "https://commons.wikimedia.org/wiki/File:Miss_Mulrooney.jpg",
     "caption": "'MARY'S PLACE', BONANZA CREEK, c. 1898",
     "credit": "Unknown photographer. Public domain",
-    "at": 0.12
+    "at": "+0.3"
    },
    "s": [
     186
@@ -2970,7 +3060,7 @@
   {
    "kind": "closeup",
    "who": "belinda",
-   "set": "street",
+   "set": "frontier",
    "time": "day",
    "emotion": "smug",
    "side": "left",
@@ -2991,19 +3081,19 @@
    "time": "day",
    "icons": [
     {
-     "name": "shopping",
+     "name": "sack",
      "label": "CLOTH",
      "at": "cloth",
-     "text": "SALE",
-     "top": "SOLD"
+     "text": "CLOTH"
     },
     {
-     "name": "heart",
+     "name": "bottle",
      "label": "HOT WATER BOTTLES",
      "at": "bottles"
     },
     {
-     "name": "gift",
+     "name": "coat",
+     "color": "#D98AA8",
      "label": "SILK UNDERWEAR",
      "at": "silk"
     }
@@ -3015,9 +3105,14 @@
   },
   {
    "kind": "wide",
-   "set": "street",
+   "set": "frontier",
    "time": "dusk",
-   "shop": "FAIRVIEW",
+   "signs": [
+    "ROADHOUSE",
+    "",
+    "FAIRVIEW HOTEL",
+    ""
+   ],
    "chars": [
     {
      "id": "belinda",
@@ -3034,7 +3129,7 @@
    ],
    "props": [
     {
-     "icon": "house",
+     "icon": "lantern",
      "x": 420,
      "y": 780,
      "s": 0.6,
@@ -3070,9 +3165,14 @@
   },
   {
    "kind": "wide",
-   "set": "street",
+   "set": "frontier",
    "time": "day",
-   "shop": "MARKET",
+   "signs": [
+    "MARKET",
+    "FLOUR & FEED",
+    "",
+    "SALOON"
+   ],
    "chars": [
     {
      "id": "eli",
@@ -3091,6 +3191,15 @@
      "x": 1300,
      "emotion": "greedy",
      "face": -0.7
+    }
+   ],
+   "props": [
+    {
+     "icon": "sack",
+     "x": 1030,
+     "y": 900,
+     "s": 0.5,
+     "at": "food"
     }
    ],
    "labels": [
@@ -3145,7 +3254,7 @@
   {
    "kind": "closeup",
    "who": "eli",
-   "set": "street",
+   "set": "frontier",
    "time": "dusk",
    "emotion": "smile",
    "side": "left",
@@ -3165,7 +3274,7 @@
   {
    "kind": "closeup",
    "who": "eli",
-   "set": "street",
+   "set": "frontier",
    "time": "dusk",
    "emotion": "sad",
    "side": "right",
@@ -3193,7 +3302,7 @@
      "RICH"
     ],
     "title": "THE KLONDIKE IN NUMBERS",
-    "show_values": false,
+    "show_values": true,
     "highlight": 2,
     "at": "four"
    },
@@ -3226,7 +3335,6 @@
      "color": "lime"
     }
    ],
-   "hud_hide": "eight",
    "s": [
     202
    ],
@@ -3389,12 +3497,14 @@
    "time": "day",
    "icons": [
     {
-     "name": "target",
+     "name": "calendar",
+     "top": "CHOICES",
+     "text": "3",
      "label": "3 CHOICES",
      "at": "three"
     },
     {
-     "name": "phone",
+     "name": "book",
      "label": "COMMENT A OR B",
      "at": "comments"
     }
@@ -3414,10 +3524,10 @@
      "id": "eli",
      "x": 960,
      "emotion": "smile",
-     "pose": "wave",
+     "pose": "tiphat",
      "beats": [
       {
-       "at": 0.55,
+       "at": 0.5,
        "pose": "idle"
       }
      ]
@@ -3465,12 +3575,12 @@
    "wall": "teal",
    "time": "dusk",
    "emotion": "happy",
-   "pose": "point",
    "side": "left",
-   "beats": [
+   "labels": [
     {
-     "at": 0.7,
-     "pose": "idle"
+     "text": "EPISODE 1: 1849",
+     "at": "missed",
+     "color": "gold"
     }
    ],
    "s": [

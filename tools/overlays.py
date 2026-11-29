@@ -24,20 +24,11 @@ def cue(sh, at, default=0.0):
 for sh in tl.shots:
     sp = sh["spec"]; t0, t1 = round(sh["t0"], 3), round(sh["t1"], 3)
     if sp.get("kind") in HIDE_KINDS or sp.get("doc") or sp.get("score") or sp.get("thennow") or sp.get("endcard"): hide.append([t0, t1])
-    # engine labels in the top slots (0 and 3) on the right half sit under the HUD (v3 render: "MY GOLD", "YOUR SCORE?"):
-    # the HUD steps aside while such a label is on screen
-    elif sp.get("labels") and sp.get("kind") != "map":
-        xs = [c.get("x", 960) for c in sp.get("chars", [])]
-        dx = (sp.get("side", "left") != "right") if sp.get("kind") == "closeup" else (not xs or sum(xs) / len(xs) < 960)
-        for i, L in enumerate(sp["labels"]):
-            right = L["x"] > 900 if L.get("x") is not None else dx
-            if right and i % 4 in (0, 3) and L.get("y", 0) < 520: hide.append([cue(sh, L.get("at"), .25 + .2 * i) - .2, t1])
-    # a shot can ask the HUD to step aside from a cue word on (map labels near the top right)
-    if sp.get("hud_hide"): hide.append([cue(sh, sp["hud_hide"] if isinstance(sp["hud_hide"], str) else None, 0.0) - .2, t1])
+    # (engine labels now keep out of the HUD box themselves: shots.Shot.layout_labels, 2026-11-29)
     if sp.get("day") and (not days or days[-1]["day"] != sp["day"]): days.append({"t": t0, "day": sp["day"]})
     if sp.get("doc"):
         dc = sp["doc"]; im = skia.Image.open(str(OVL / "public" / dc["img"]))
-        items.append(dict(type="doc", t0=cue(sh, dc.get("at"), .1), t1=t1, img=dc["img"], caption=dc["caption"], credit=dc["credit"],
+        items.append(dict(type="doc", t0=min(cue(sh, dc.get("at"), .1), t0 + .5),  # never an empty frame before the photo t1=t1, img=dc["img"], caption=dc["caption"], credit=dc["credit"],
                           ar=round(im.width() / im.height(), 4)))
     if sp.get("today"):
         td = sp["today"]; a = cue(sh, td.get("at"), .3); items.append(dict(type="today", t0=a, t1=min(t1, a + 4.0), then=td["then"], now=td["now"], year=str(story.get("year", 1849))))

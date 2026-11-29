@@ -54,6 +54,20 @@ if (P / "timing.json").exists():
         dur = s["t1"] - s["t0"]; lim = 2.9 if not s.get("silent") else 1.2
         if dur < lim: out.append(f"shot {s['k']:3d} {s['spec'].get('kind', ''):8s} at {int(s['t0'] // 60)}:{s['t0'] % 60:04.1f}: only {dur:.1f} s on screen")
     if tl.duration < 600: out.append(f"LENGTH {tl.duration / 60:.2f} min: under 10 minutes (user rule)")
+    # label layout: the engine's own boxes (labels vs HUD, heads, place names, each other)
+    from engine import shots as SH
+    from engine.render import _G, setup
+    setup(str(P))
+    for s in tl.shots:
+        try:
+            shot = SH.build(s, tl, _G["cast"], _G["env"]); shot.layout_labels()
+        except Exception as e:
+            out.append(f"shot {s['k']:3d}: layout check failed ({e})"); continue
+        for L in shot.layout_log:
+            if L.get("clash"): out.append(f"shot {s['k']:3d} {s['spec'].get('kind', ''):8s} at {int(L['t'] // 60)}:{L['t'] % 60:04.1f}: label '{L['text']}' has no free spot")
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from era import problems
+    for i, msg in problems(d): out.append(f"shot {i:3d}: {msg}")
     ov = P / "work" / "overlays.json"
     if ov.exists():
         items = json.loads(ov.read_text(encoding="utf-8"))["items"]
@@ -77,6 +91,27 @@ if mp4:
         elif t - cut > 7.0 and abs(t - cut - 7.0) < 0.26: out.append(f"video {int(t // 60)}:{t % 60:04.1f}: no cut for 7 s")
         still = still + 1 if dv < 0.6 else 0
         if still == int(4 * fps): out.append(f"video {int(t // 60)}:{t % 60:04.1f}: nearly static for 4 s")
+    # empty / black frames (Klondike: 1-2 s of plain background before counters and photos, black flashes at diary pages)
+    col = subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp4), "-vf", f"fps={fps},scale={w}:{h}", "-pix_fmt", "rgb24", "-f", "rawvideo", "-"],
+                         capture_output=True, check=True).stdout
+    cf = np.frombuffer(col, np.uint8).reshape(-1, h, w, 3).astype(np.int16)
+    body = cf[:, :, : int(w * .74)]  # leave out the HUD corner
+    flat = body.reshape(len(cf), -1, 3).std(axis=1).mean(axis=1) < 9
+    dark = body.mean(axis=(1, 2, 3)) < 14
+    for name, m in (("empty frame (plain background)", flat & ~dark), ("black frame", dark)):
+        j = 0
+        while j < len(m):
+            if m[j]:
+                k2 = j
+                while k2 + 1 < len(m) and m[k2 + 1]: k2 += 1
+                if (k2 - j + 1) / fps >= (.5 if name.startswith("empty") else .25): out.append(f"video {int(j / fps // 60)}:{j / fps % 60:04.1f}: {name} for {(k2 - j + 1) / fps:.1f} s")
+                j = k2 + 1
+            else: j += 1
+    # contact sheets of the whole video, 2 frames a second with the time under each, for the frame-by-frame review
+    for f_ in W.glob("full_*.jpg"): f_.unlink()
+    font = next((q for q in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",) if Path(q).exists()), None)
+    vf = "fps=2,scale=384:216" + (f",drawtext=fontfile={font}:text='%{{pts\\:hms}}':x=6:y=6:fontsize=20:fontcolor=white:box=1:boxcolor=black@0.6" if font else "") + ",tile=5x8"
+    subprocess.run(["ffmpeg", "-v", "error", "-i", str(mp4), "-vf", vf, "-q:v", "4", str(W / "full_%02d.jpg")], check=False)
 (W / "audit.txt").write_text("\n".join(out) + "\n", encoding="utf-8")
 print(f"{len(out)} findings -> {W / 'audit.txt'}")
 for line in out[:60]: print(" ", line)
