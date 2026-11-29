@@ -3516,9 +3516,23 @@
   },
   {
    "kind": "wide",
-   "set": "home",
-   "wall": "teal",
-   "time": "dusk",
+   "set": "frontier",
+   "time": "night",
+   "signs": [
+    "HOTEL",
+    "",
+    "",
+    "SALOON"
+   ],
+   "props": [
+    {
+     "icon": "lantern",
+     "x": 1500,
+     "y": 820,
+     "s": 0.5,
+     "at": 0.0
+    }
+   ],
    "chars": [
     {
      "id": "eli",
@@ -3571,9 +3585,8 @@
   {
    "kind": "closeup",
    "who": "eli",
-   "set": "home",
-   "wall": "teal",
-   "time": "dusk",
+   "set": "frontier",
+   "time": "night",
    "emotion": "happy",
    "side": "left",
    "labels": [
