@@ -1,0 +1,3321 @@
+{
+ "title": "I Survived 100 Days in the Klondike Gold Rush",
+ "mood": "tense",
+ "cast": {
+  "eli": {
+   "skin": "light",
+   "outfit": "sweater",
+   "color": "#9A5B34",
+   "hair": "curly",
+   "hair_col": "#5A3A22",
+   "hat": "fedora",
+   "hat_col": "#6B4A2B"
+  },
+  "tom": {
+   "skin": "fair",
+   "outfit": "sweater",
+   "color": "#3F6E4A",
+   "hair": "short",
+   "hair_col": "#C9A25A",
+   "beard": true,
+   "hat": "cap",
+   "hat_col": "#2E4A36"
+  },
+  "packer": {
+   "skin": "brown",
+   "outfit": "sweater",
+   "color": "#5A4A7A",
+   "hair": "short",
+   "hair_col": "#1E1A1A"
+  },
+  "soapy": {
+   "skin": "fair",
+   "outfit": "suit",
+   "color": "#2A2A33",
+   "hair": "slick",
+   "beard": true,
+   "hat": "fedora",
+   "hat_col": "#1E1E24"
+  },
+  "mountie": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#B4232C",
+   "tie": "none",
+   "hair": "short",
+   "moustache": true,
+   "hat": "fedora",
+   "hat_col": "#6B4A2B"
+  },
+  "clerk": {
+   "skin": "tan",
+   "outfit": "suit",
+   "color": "#3B4660",
+   "hair": "bald",
+   "glasses": true,
+   "tie": "none"
+  },
+  "belinda": {
+   "skin": "fair",
+   "outfit": "dress",
+   "color": "#2E3A5A",
+   "hair": "bun",
+   "hair_col": "#3A2A22"
+  },
+  "miner": {
+   "skin": "olive",
+   "outfit": "sweater",
+   "color": "#7A2E3A",
+   "hair": "slick",
+   "moustache": true,
+   "hat": "fedora"
+  }
+ },
+ "overlay": true,
+ "min_shot": 3.0,
+ "hud": [
+  {
+   "s": 0,
+   "money": 115,
+   "health": 30,
+   "food": 90
+  },
+  {
+   "s": 12,
+   "money": 120,
+   "health": 90,
+   "food": 100
+  },
+  {
+   "s": 70,
+   "money": 115
+  },
+  {
+   "s": 85,
+   "health": 75
+  },
+  {
+   "s": 99,
+   "health": 60,
+   "food": 95
+  },
+  {
+   "s": 114,
+   "health": 40
+  },
+  {
+   "s": 131,
+   "money": 97,
+   "health": 55,
+   "food": 88
+  },
+  {
+   "s": 137,
+   "money": 31,
+   "health": 65,
+   "food": 75
+  },
+  {
+   "s": 164,
+   "money": 6,
+   "health": 60,
+   "food": 60
+  },
+  {
+   "s": 168,
+   "health": 50,
+   "food": 50
+  },
+  {
+   "s": 192,
+   "money": 160,
+   "food": 15
+  }
+ ],
+ "shots": [
+  {
+   "kind": "title",
+   "text": "DAY 15",
+   "s": [
+    0
+   ],
+   "day": 15
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "pass",
+   "time": "dusk",
+   "emotion": "shocked",
+   "pose": "stressed",
+   "side": "left",
+   "labels": [
+    {
+     "text": "AVALANCHE",
+     "at": "moving",
+     "color": "red"
+    }
+   ],
+   "beats": [
+    {
+     "at": 0.6,
+     "pose": "idle"
+    }
+   ],
+   "s": [
+    1
+   ],
+   "day": 15
+  },
+  {
+   "kind": "crowd",
+   "count": 18,
+   "emotion": "shocked",
+   "set": "void",
+   "at": "screaming",
+   "s": [
+    2
+   ],
+   "day": 15
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "void",
+   "time": "day",
+   "emotion": "embarrassed",
+   "pose": "shrug",
+   "side": "right",
+   "beats": [
+    {
+     "at": 0.5,
+     "pose": "idle"
+    }
+   ],
+   "s": [
+    3
+   ],
+   "day": 15
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "wave",
+     "talk": true,
+     "beats": [
+      {
+       "at": 0.55,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "STILL NOT REAL",
+     "at": "real",
+     "color": "red"
+    }
+   ],
+   "s": [
+    4,
+    6
+   ],
+   "day": 15
+  },
+  {
+   "kind": "icon",
+   "time": "day",
+   "icons": [
+    {
+     "name": "book",
+     "label": "REAL HISTORY",
+     "at": "everything"
+    },
+    {
+     "name": "calendar",
+     "label": "1898",
+     "at": "1898",
+     "top": "YEAR",
+     "text": "1898"
+    }
+   ],
+   "s": [
+    7
+   ],
+   "day": 15
+  },
+  {
+   "kind": "walk",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "emotion": "confident"
+    }
+   ],
+   "labels": [
+    {
+     "text": "100 DAYS",
+     "at": "hundred",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    8
+   ],
+   "day": 15
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1520,
+     "emotion": "calm",
+     "pose": "present_left",
+     "beats": [
+      {
+       "at": 0.4,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "doc": {
+    "img": "docs/k/chilkoot.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:ChilkootPass_steps.jpg",
+    "caption": "STAMPEDERS ON THE CHILKOOT PASS, 1898",
+    "credit": "George G. Cantwell, 1898. Public domain",
+    "at": 0.12
+   },
+   "s": [
+    9,
+    11
+   ],
+   "day": 15
+  },
+  {
+   "kind": "title",
+   "text": "DAY 1",
+   "diary": {
+    "day": 1,
+    "date": "MAR 1898",
+    "note": "Dyea. A beach full of crates."
+   },
+   "min": 3.4,
+   "s": [
+    12,
+    14
+   ],
+   "day": 1
+  },
+  {
+   "kind": "skyline",
+   "time": "dusk",
+   "tag": "SEATTLE · JULY 1897",
+   "s": [
+    15
+   ],
+   "day": 1
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "ALASKA",
+     "x": 520,
+     "y": 380
+    },
+    {
+     "name": "SEATTLE",
+     "x": 1420,
+     "y": 820
+    }
+   ],
+   "vehicle": "ship",
+   "at": "Portland",
+   "labels": [
+    {
+     "text": "THE PORTLAND",
+     "at": "steamship",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    16
+   ],
+   "day": 1
+  },
+  {
+   "kind": "crowd",
+   "count": 28,
+   "emotion": "excited",
+   "set": "street",
+   "at": "waiting",
+   "s": [
+    17
+   ],
+   "day": 1
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "newspaper",
+     "title": "SEATTLE POST-INTELLIGENCER",
+     "text": "A TON OF GOLD!",
+     "at": 0.08,
+     "ring_at": "ton"
+    }
+   ],
+   "s": [
+    18
+   ],
+   "day": 1
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 2,
+    "suffix": " TONS",
+    "at": "two"
+   },
+   "caption": "OF GOLD ON ONE SHIP",
+   "icon": "moneybag",
+   "s": [
+    19
+   ],
+   "day": 1
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "time": "day",
+   "shop": "DOCK",
+   "chars": [
+    {
+     "id": "miner",
+     "x": 700,
+     "emotion": "smug",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "id": "eli",
+     "x": 1300,
+     "emotion": "shocked",
+     "face": -0.7
+    }
+   ],
+   "s": [
+    20
+   ],
+   "day": 1
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "office",
+   "era": "old",
+   "calendar": "JULY 1897",
+   "time": "day",
+   "emotion": "greedy",
+   "side": "left",
+   "labels": [
+    {
+     "text": "GOLD FEVER",
+     "at": "mind",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    21
+   ],
+   "day": 1
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "old",
+   "calendar": "JULY 1897",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 760,
+     "emotion": "tired",
+     "pose": "pockets"
+    }
+   ],
+   "props": [
+    {
+     "icon": "book",
+     "x": 1400,
+     "y": 760,
+     "s": 0.6,
+     "at": "numbers"
+    }
+   ],
+   "s": [
+    22
+   ],
+   "day": 1
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1520,
+     "emotion": "excited",
+     "pose": "present_left",
+     "beats": [
+      {
+       "at": 0.4,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "doc": {
+    "img": "docs/k/portland.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Passengers_aboard_the_SS_PORTLAND,_ca_1897_(TRANSPORT_545).jpg",
+    "caption": "PASSENGERS ON THE SS PORTLAND, c. 1897",
+    "credit": "Unknown photographer. Public domain",
+    "at": 0.12
+   },
+   "s": [
+    23
+   ],
+   "day": 1
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 100000,
+    "at": "hundred"
+   },
+   "caption": "PEOPLE SET OFF FOR THE YUKON",
+   "icon": "target",
+   "s": [
+    24
+   ],
+   "day": 1
+  },
+  {
+   "kind": "crowd",
+   "count": 22,
+   "emotion": "excited",
+   "set": "void",
+   "highlight": "eli",
+   "at": "Clerks",
+   "s": [
+    25,
+    27
+   ],
+   "day": 1
+  },
+  {
+   "kind": "closeup",
+   "who": "clerk",
+   "set": "office",
+   "era": "old",
+   "calendar": "JULY 1897",
+   "time": "day",
+   "emotion": "excited",
+   "pose": "celebrate",
+   "side": "right",
+   "labels": [
+    {
+     "text": "I QUIT",
+     "at": "quit",
+     "color": "red"
+    }
+   ],
+   "beats": [
+    {
+     "at": 0.6,
+     "pose": "idle"
+    }
+   ],
+   "s": [
+    28
+   ],
+   "day": 1
+  },
+  {
+   "kind": "walk",
+   "set": "street",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "emotion": "excited"
+    }
+   ],
+   "labels": [
+    {
+     "text": "SOLD IT ALL",
+     "at": "sold",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    29
+   ],
+   "day": 1
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "receipt",
+     "title": "PASSAGE NORTH",
+     "rows": [
+      [
+       "Seattle - Dyea",
+       "$35"
+      ]
+     ],
+     "text": "$35",
+     "at": 0.05
+    }
+   ],
+   "today": {
+    "then": "$35 TICKET",
+    "now": "$1,200 TODAY",
+    "at": "today's"
+   },
+   "s": [
+    30,
+    31
+   ],
+   "day": 1
+  },
+  {
+   "kind": "title",
+   "s": [
+    32
+   ],
+   "text": "Here's the problem nobody told us about.",
+   "day": 1
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "day",
+   "emotion": "thinking",
+   "side": "left",
+   "labels": [
+    {
+     "text": "CANADA",
+     "at": "Canada",
+     "color": "red"
+    }
+   ],
+   "s": [
+    33
+   ],
+   "day": 1
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "DYEA",
+     "x": 1450,
+     "y": 860
+    },
+    {
+     "name": "CHILKOOT",
+     "x": 1180,
+     "y": 640
+    },
+    {
+     "name": "DAWSON",
+     "x": 520,
+     "y": 300
+    }
+   ],
+   "vehicle": "ship",
+   "at": "mountains",
+   "labels": [
+    {
+     "text": "500 MILES OF RIVER",
+     "at": "river",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    34
+   ],
+   "day": 1
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "day",
+   "chars": [
+    {
+     "id": "mountie",
+     "x": 720,
+     "emotion": "confident",
+     "pose": "hips"
+    },
+    {
+     "id": "eli",
+     "x": 1240,
+     "emotion": "nervous",
+     "pose": "idle",
+     "face": -0.7
+    }
+   ],
+   "lower_third": {
+    "name": "NORTH-WEST MOUNTED POLICE",
+    "sub": "CANADA'S BORDER POLICE",
+    "at": "police"
+   },
+   "labels": [
+    {
+     "text": "A YEAR'S FOOD",
+     "at": "food",
+     "x": 960,
+     "y": 300,
+     "color": "gold"
+    }
+   ],
+   "s": [
+    35,
+    36
+   ],
+   "day": 1
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 1095,
+    "suffix": " LB",
+    "at": "year"
+   },
+   "caption": "3 POUNDS A DAY x 365",
+   "icon": "calendar",
+   "compare": {
+    "text": "HALF A TON OF FOOD",
+    "icon": "warning",
+    "at": "thousand"
+   },
+   "s": [
+    37,
+    38
+   ],
+   "day": 1
+  },
+  {
+   "kind": "icon",
+   "time": "day",
+   "icons": [
+    {
+     "name": "house",
+     "label": "TENT",
+     "at": "tent"
+    },
+    {
+     "name": "target",
+     "label": "TOOLS",
+     "at": "tools"
+    },
+    {
+     "name": "gift",
+     "label": "CLOTHES",
+     "at": "clothes"
+    }
+   ],
+   "s": [
+    39
+   ],
+   "day": 1
+  },
+  {
+   "kind": "title",
+   "s": [
+    40
+   ],
+   "text": "They called it the ton of goods.",
+   "day": 1
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "receipt",
+     "title": "COOPER & LEVY, SEATTLE",
+     "rows": [
+      [
+       "Flour 400 lb",
+       ""
+      ],
+      [
+       "Bacon 150 lb",
+       ""
+      ],
+      [
+       "Beans 125 lb",
+       ""
+      ],
+      [
+       "Tent, stove, tools",
+       ""
+      ]
+     ],
+     "text": "$500",
+     "at": 0.05
+    }
+   ],
+   "today": {
+    "then": "$500 OUTFIT",
+    "now": "$17,000 TODAY",
+    "at": "seventeen"
+   },
+   "s": [
+    41,
+    42
+   ],
+   "day": 1
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "day",
+   "emotion": "worried",
+   "side": "right",
+   "labels": [
+    {
+     "text": "$120 LEFT",
+     "at": "left",
+     "color": "red"
+    }
+   ],
+   "s": [
+    43
+   ],
+   "day": 1
+  },
+  {
+   "kind": "title",
+   "text": "DAY 2",
+   "diary": {
+    "day": 2,
+    "date": "MAR 1898",
+    "note": "One ton. One man."
+   },
+   "min": 3.4,
+   "s": [
+    44
+   ],
+   "day": 2
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1400,
+     "emotion": "shocked",
+     "pose": "facepalm",
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "gift",
+     "x": 420,
+     "y": 820,
+     "s": 0.8,
+     "at": "goods"
+    },
+    {
+     "icon": "gift",
+     "x": 640,
+     "y": 860,
+     "s": 0.7,
+     "at": "beach"
+    }
+   ],
+   "s": [
+    45
+   ],
+   "day": 2
+  },
+  {
+   "kind": "chart",
+   "board": "chalk",
+   "who": "eli",
+   "chart": {
+    "type": "bar",
+    "values": [
+     400,
+     150,
+     125
+    ],
+    "labels": [
+     "FLOUR",
+     "BACON",
+     "BEANS"
+    ],
+    "title": "POUNDS",
+    "show_values": true,
+    "at": "flour"
+   },
+   "s": [
+    46,
+    48
+   ],
+   "day": 2
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "day",
+   "emotion": "tired",
+   "side": "left",
+   "labels": [
+    {
+     "text": "1 MAN",
+     "at": "one",
+     "color": "cream"
+    }
+   ],
+   "s": [
+    49
+   ],
+   "day": 2
+  },
+  {
+   "kind": "title",
+   "text": "DAY 4",
+   "diary": {
+    "day": 4,
+    "date": "MAR 1898",
+    "note": "Two passes. Both bad?"
+   },
+   "min": 3.4,
+   "s": [
+    50
+   ],
+   "day": 4
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "DYEA",
+     "x": 1300,
+     "y": 860
+    },
+    {
+     "name": "SKAGWAY",
+     "x": 1600,
+     "y": 880
+    },
+    {
+     "name": "LAKE BENNETT",
+     "x": 780,
+     "y": 340
+    }
+   ],
+   "at": "ways",
+   "s": [
+    51
+   ],
+   "day": 4
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "pass",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1500,
+     "emotion": "shocked",
+     "pose": "point",
+     "face": -0.8,
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHILKOOT PASS",
+     "at": "Chilkoot",
+     "x": 1440,
+     "y": 330,
+     "color": "lime"
+    }
+   ],
+   "s": [
+    52,
+    53
+   ],
+   "day": 4
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "pass",
+   "time": "day",
+   "emotion": "worried",
+   "side": "right",
+   "labels": [
+    {
+     "text": "STEPS IN THE ICE",
+     "at": "steps",
+     "color": "sky"
+    }
+   ],
+   "s": [
+    54
+   ],
+   "day": 4
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 640,
+     "emotion": "tired",
+     "pose": "hold"
+    },
+    {
+     "id": "packer",
+     "x": 1300,
+     "emotion": "confident",
+     "pose": "hips"
+    }
+   ],
+   "lower_third": {
+    "name": "TLINGIT PACKERS",
+    "sub": "THEY KNEW THE PASS",
+    "at": "Tlingit"
+   },
+   "s": [
+    55,
+    56
+   ],
+   "day": 4
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 600,
+     "emotion": "thinking",
+     "pose": "think"
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHITE PASS",
+     "at": "White",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    57,
+    58
+   ],
+   "day": 4
+  },
+  {
+   "kind": "icon",
+   "time": "day",
+   "icons": [
+    {
+     "name": "car",
+     "label": "HORSES",
+     "at": "horses"
+    },
+    {
+     "name": "heart",
+     "label": "NO CARRYING",
+     "at": "carrying"
+    }
+   ],
+   "s": [
+    59,
+    60
+   ],
+   "day": 4
+  },
+  {
+   "kind": "walk",
+   "set": "street",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "emotion": "smile"
+    }
+   ],
+   "s": [
+    61
+   ],
+   "day": 4
+  },
+  {
+   "kind": "skyline",
+   "time": "dusk",
+   "tag": "SKAGWAY · 1898",
+   "labels": [
+    {
+     "text": "10,000 PASSING",
+     "at": "thousand",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    62
+   ],
+   "day": 4
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "time": "night",
+   "shop": "SALOON",
+   "chars": [
+    {
+     "id": "soapy",
+     "x": 760,
+     "emotion": "smug",
+     "pose": "tiphat",
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "id": "eli",
+     "x": 1320,
+     "emotion": "nervous",
+     "pose": "idle",
+     "face": -0.7
+    }
+   ],
+   "lower_third": {
+    "name": "JEFFERSON 'SOAPY' SMITH",
+    "sub": "CON MAN, SKAGWAY",
+    "at": "Soapy"
+   },
+   "s": [
+    63
+   ],
+   "day": 4
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1520,
+     "emotion": "smug",
+     "pose": "present_left",
+     "beats": [
+      {
+       "at": 0.4,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "doc": {
+    "img": "docs/k/soapy.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Soapy_Smith_1898c.jpg",
+    "caption": "JEFFERSON 'SOAPY' SMITH, 1898",
+    "credit": "Library of Congress. Public domain",
+    "at": 0.12
+   },
+   "s": [
+    64
+   ],
+   "day": 4
+  },
+  {
+   "kind": "icon",
+   "time": "night",
+   "icons": [
+    {
+     "name": "money",
+     "label": "CARD GAMES",
+     "at": "card"
+    },
+    {
+     "name": "book",
+     "label": "FAKE OFFICES",
+     "at": "fake"
+    },
+    {
+     "name": "phone",
+     "label": "TELEGRAPH",
+     "at": "telegraph"
+    }
+   ],
+   "s": [
+    65
+   ],
+   "day": 4
+  },
+  {
+   "kind": "wide",
+   "set": "office",
+   "era": "old",
+   "calendar": "MAR 1898",
+   "time": "night",
+   "chars": [
+    {
+     "id": "clerk",
+     "x": 700,
+     "emotion": "greedy",
+     "pose": "explain"
+    },
+    {
+     "id": "eli",
+     "x": 1260,
+     "emotion": "happy",
+     "pose": "idle",
+     "face": -0.7
+    }
+   ],
+   "today": {
+    "then": "$5 MESSAGE",
+    "now": "$175 TODAY",
+    "at": "five"
+   },
+   "s": [
+    66
+   ],
+   "day": 4
+  },
+  {
+   "kind": "closeup",
+   "who": "clerk",
+   "set": "office",
+   "era": "old",
+   "time": "night",
+   "emotion": "smug",
+   "side": "right",
+   "stamp": {
+    "text": "NO LINE",
+    "at": "no"
+   },
+   "s": [
+    67,
+    68
+   ],
+   "day": 4
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "street",
+   "time": "night",
+   "emotion": "embarrassed",
+   "pose": "facepalm",
+   "side": "left",
+   "labels": [
+    {
+     "text": "-$5",
+     "at": "shell",
+     "color": "red"
+    }
+   ],
+   "beats": [
+    {
+     "at": 0.7,
+     "pose": "idle"
+    }
+   ],
+   "s": [
+    69,
+    70
+   ],
+   "day": 4
+  },
+  {
+   "kind": "title",
+   "s": [
+    71
+   ],
+   "text": "So here's your first choice.",
+   "day": 4
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "eli",
+    "title": "CHILKOOT ON FOOT",
+    "emotion": "tired",
+    "at": "Chilkoot"
+   },
+   "right": {
+    "who": "eli",
+    "title": "WHITE PASS HORSE",
+    "emotion": "happy",
+    "at": "horse"
+   },
+   "s": [
+    72,
+    73
+   ],
+   "day": 4
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "eli",
+    "title": "",
+    "emotion": "tired",
+    "at": 0.0
+   },
+   "right": {
+    "who": "eli",
+    "title": "",
+    "emotion": "happy",
+    "at": 0.0
+   },
+   "hold": 4.5,
+   "decision": {
+    "n": 1,
+    "a": "CHILKOOT ON FOOT",
+    "b": "HORSE, WHITE PASS"
+   },
+   "day": 4
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "dusk",
+   "emotion": "thinking",
+   "side": "left",
+   "s": [
+    74
+   ],
+   "day": 4
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "miner",
+     "x": 700,
+     "emotion": "sad",
+     "pose": "explain",
+     "talk": true
+    },
+    {
+     "id": "eli",
+     "x": 1260,
+     "emotion": "worried",
+     "pose": "idle",
+     "face": -0.7
+    }
+   ],
+   "labels": [
+    {
+     "text": "MUD & ROCK",
+     "at": "mud",
+     "x": 960,
+     "y": 300,
+     "color": "cream"
+    }
+   ],
+   "beats": [
+    {
+     "who": "eli",
+     "at": "bridges",
+     "emotion": "shocked"
+    }
+   ],
+   "s": [
+    75,
+    76
+   ],
+   "day": 4
+  },
+  {
+   "kind": "closeup",
+   "who": "miner",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "dusk",
+   "emotion": "sad",
+   "side": "right",
+   "s": [
+    77,
+    79
+   ],
+   "day": 4
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 3000,
+    "at": "thousand"
+   },
+   "caption": "ANIMALS DEAD IN ONE YEAR",
+   "icon": "warning",
+   "s": [
+    80
+   ],
+   "day": 4
+  },
+  {
+   "kind": "title",
+   "s": [
+    81
+   ],
+   "text": "They called it the Dead Horse Trail.",
+   "day": 4
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 960,
+     "emotion": "happy",
+     "pose": "point",
+     "beats": [
+      {
+       "at": 0.55,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "CHILKOOT WINS",
+     "at": "right",
+     "color": "lime"
+    }
+   ],
+   "beats": [
+    {
+     "who": "eli",
+     "at": "horse",
+     "emotion": "worried",
+     "pose": "shrug"
+    },
+    {
+     "who": "eli",
+     "at": "outfit",
+     "pose": "idle"
+    }
+   ],
+   "s": [
+    82,
+    83
+   ],
+   "day": 4
+  },
+  {
+   "kind": "title",
+   "text": "DAY 6",
+   "diary": {
+    "day": 6,
+    "date": "MAR 1898",
+    "note": "Fifty pounds. Down. Again."
+   },
+   "min": 3.4,
+   "s": [
+    84
+   ],
+   "day": 6
+  },
+  {
+   "kind": "walk",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "emotion": "tired"
+    }
+   ],
+   "s": [
+    85,
+    86
+   ],
+   "day": 6
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "pass",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1500,
+     "emotion": "tired",
+     "pose": "hold",
+     "face": -0.8
+    }
+   ],
+   "labels": [
+    {
+     "text": "50 LB",
+     "at": "fifty",
+     "x": 760,
+     "y": 330,
+     "color": "gold"
+    }
+   ],
+   "s": [
+    87
+   ],
+   "day": 6
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 40,
+    "suffix": " LOADS",
+    "at": "forty"
+   },
+   "caption": "2,000 LB ÷ 50 LB",
+   "icon": "hourglass",
+   "s": [
+    88
+   ],
+   "day": 6
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "DYEA",
+     "x": 1450,
+     "y": 820
+    },
+    {
+     "name": "LAKE BENNETT",
+     "x": 560,
+     "y": 360
+    }
+   ],
+   "at": "walked",
+   "labels": [
+    {
+     "text": "33 MILES",
+     "at": "thirty",
+     "color": "lime"
+    },
+    {
+     "text": "WALKED: 1,000",
+     "at": "thousand",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    89
+   ],
+   "day": 6
+  },
+  {
+   "kind": "title",
+   "text": "DAY 9",
+   "diary": {
+    "day": 9,
+    "date": "MAR 1898",
+    "note": "Sheep Camp. Everyone coughs."
+   },
+   "min": 3.4,
+   "s": [
+    90
+   ],
+   "day": 9
+  },
+  {
+   "kind": "walk",
+   "set": "mountain",
+   "variant": "camp",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "emotion": "tired"
+    }
+   ],
+   "tag": "SHEEP CAMP · 1898",
+   "s": [
+    91,
+    92
+   ],
+   "day": 9
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "pass",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1560,
+     "emotion": "worried",
+     "pose": "point",
+     "face": -0.8,
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "THE SCALES",
+     "at": "Scales",
+     "x": 1100,
+     "y": 560,
+     "color": "cream"
+    },
+    {
+     "text": "GOLDEN STAIRS",
+     "at": "Golden",
+     "x": 700,
+     "y": 300,
+     "color": "gold"
+    }
+   ],
+   "s": [
+    93,
+    94
+   ],
+   "day": 9
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1520,
+     "emotion": "shocked",
+     "pose": "present_left",
+     "beats": [
+      {
+       "at": 0.4,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "doc": {
+    "img": "docs/k/stairs.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Scales_and_summit_of_Chilkoot_Pass,_1898_(MOHAI_7249).jpg",
+    "caption": "THE SCALES AND THE SUMMIT, CHILKOOT, 1898",
+    "credit": "Eric A. Hegg, 1898. Public domain",
+    "at": 0.12
+   },
+   "s": [
+    95
+   ],
+   "day": 9
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 1500,
+    "at": "Fifteen"
+   },
+   "caption": "STEPS IN THE ICE",
+   "icon": "target",
+   "s": [
+    96
+   ],
+   "day": 9
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "pass",
+   "time": "day",
+   "emotion": "nervous",
+   "side": "right",
+   "labels": [
+    {
+     "text": "HOURS",
+     "at": "hours",
+     "color": "red"
+    }
+   ],
+   "s": [
+    97
+   ],
+   "day": 9
+  },
+  {
+   "kind": "title",
+   "text": "DAY 12",
+   "diary": {
+    "day": 12,
+    "date": "APR 1898",
+    "note": "Snow. Snow. Snow."
+   },
+   "min": 3.4,
+   "s": [
+    98
+   ],
+   "day": 12
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "camp",
+   "time": "night",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 960,
+     "emotion": "worried",
+     "pose": "pockets"
+    }
+   ],
+   "s": [
+    99,
+    100
+   ],
+   "day": 12
+  },
+  {
+   "kind": "closeup",
+   "who": "packer",
+   "set": "mountain",
+   "variant": "camp",
+   "time": "dusk",
+   "emotion": "worried",
+   "pose": "arms_crossed",
+   "side": "left",
+   "labels": [
+    {
+     "text": "NOT SAFE",
+     "at": "safe",
+     "color": "red"
+    }
+   ],
+   "s": [
+    101,
+    102
+   ],
+   "day": 12
+  },
+  {
+   "kind": "crowd",
+   "count": 20,
+   "emotion": "nervous",
+   "set": "void",
+   "at": "longer",
+   "s": [
+    103,
+    104
+   ],
+   "day": 12
+  },
+  {
+   "kind": "title",
+   "s": [
+    105
+   ],
+   "text": "So here's your second choice.",
+   "day": 12
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "eli",
+    "title": "WAIT AT CAMP",
+    "emotion": "worried",
+    "at": "wait"
+   },
+   "right": {
+    "who": "eli",
+    "title": "CLIMB TODAY",
+    "emotion": "confident",
+    "at": "climb"
+   },
+   "s": [
+    106,
+    107
+   ],
+   "day": 12
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "eli",
+    "title": "",
+    "emotion": "worried",
+    "at": 0.0
+   },
+   "right": {
+    "who": "eli",
+    "title": "",
+    "emotion": "confident",
+    "at": 0.0
+   },
+   "hold": 4.5,
+   "decision": {
+    "n": 2,
+    "a": "WAIT AT CAMP",
+    "b": "CLIMB TODAY"
+   },
+   "day": 12
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "camp",
+   "time": "night",
+   "emotion": "tired",
+   "side": "left",
+   "bubble": {
+    "who": "eli",
+    "text": "Too tired...",
+    "at": "tired",
+    "thought": true
+   },
+   "s": [
+    108,
+    110
+   ],
+   "day": 12
+  },
+  {
+   "kind": "title",
+   "text": "DAY 15",
+   "diary": {
+    "day": 15,
+    "date": "APR 3, 1898",
+    "note": "Palm Sunday. The mountain fell."
+   },
+   "min": 3.4,
+   "s": [
+    111,
+    113
+   ],
+   "day": 15
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "pass",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1600,
+     "emotion": "shocked",
+     "pose": "stressed",
+     "face": -0.8,
+     "beats": [
+      {
+       "at": 0.7,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "stamp": {
+    "text": "AVALANCHE",
+    "at": "buried",
+    "x": 760,
+    "y": 420
+   },
+   "s": [
+    114,
+    115
+   ],
+   "day": 15
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 65,
+    "at": "sixty"
+   },
+   "caption": "PEOPLE KILLED, APRIL 3, 1898",
+   "icon": "warning",
+   "s": [
+    116,
+    117
+   ],
+   "day": 15
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1520,
+     "emotion": "sad",
+     "pose": "present_left",
+     "beats": [
+      {
+       "at": 0.4,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "doc": {
+    "img": "docs/k/slide.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Approach_to_Chilkoot_Pass_depicting_aftermath_of_the_April_3,_1898_snowslide,_Alaska_(HEGG_552).jpeg",
+    "caption": "AFTER THE PALM SUNDAY SLIDE, APRIL 1898",
+    "credit": "Eric A. Hegg, 1898. Public domain",
+    "at": 0.12
+   },
+   "s": [
+    118,
+    119
+   ],
+   "day": 15
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "pass",
+   "time": "dusk",
+   "emotion": "sad",
+   "side": "right",
+   "s": [
+    120,
+    121
+   ],
+   "day": 15
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 960,
+     "emotion": "calm",
+     "pose": "present",
+     "beats": [
+      {
+       "at": 0.55,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "WAITING WINS",
+     "at": "lived",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    122
+   ],
+   "day": 15
+  },
+  {
+   "kind": "walk",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "emotion": "tired"
+    }
+   ],
+   "s": [
+    123,
+    124
+   ],
+   "day": 15
+  },
+  {
+   "kind": "title",
+   "text": "DAY 30",
+   "diary": {
+    "day": 30,
+    "date": "APR 1898",
+    "note": "The top. The border."
+   },
+   "min": 3.4,
+   "s": [
+    125,
+    127
+   ],
+   "day": 30
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "pass",
+   "time": "day",
+   "chars": [
+    {
+     "id": "mountie",
+     "x": 700,
+     "emotion": "confident",
+     "pose": "hold"
+    },
+    {
+     "id": "eli",
+     "x": 1260,
+     "emotion": "nervous",
+     "pose": "idle",
+     "face": -0.7
+    }
+   ],
+   "labels": [
+    {
+     "text": "CANADA",
+     "at": "flag",
+     "x": 960,
+     "y": 300,
+     "color": "red"
+    }
+   ],
+   "s": [
+    128,
+    129
+   ],
+   "day": 30
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "receipt",
+     "title": "CUSTOMS DUTY",
+     "rows": [
+      [
+       "Outfit",
+       "$18"
+      ]
+     ],
+     "text": "$18",
+     "at": 0.05,
+     "stamp": {
+      "text": "PAID",
+      "at": "eighteen"
+     }
+    }
+   ],
+   "today": {
+    "then": "$18 DUTY",
+    "now": "$630 TODAY",
+    "at": "eighteen"
+   },
+   "s": [
+    130,
+    131
+   ],
+   "day": 30
+  },
+  {
+   "kind": "title",
+   "text": "DAY 41",
+   "diary": {
+    "day": 41,
+    "date": "APR 1898",
+    "note": "Lake Bennett. Frozen."
+   },
+   "min": 3.4,
+   "s": [
+    132,
+    134
+   ],
+   "day": 41
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "lake",
+   "time": "day",
+   "ice": 1,
+   "emotion": "shocked",
+   "pose": "shrug",
+   "side": "left",
+   "labels": [
+    {
+     "text": "NO BOATS",
+     "at": "boats",
+     "color": "cream"
+    }
+   ],
+   "beats": [
+    {
+     "at": 0.6,
+     "pose": "idle"
+    }
+   ],
+   "s": [
+    135,
+    137
+   ],
+   "day": 41
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1520,
+     "emotion": "calm",
+     "pose": "present_left",
+     "beats": [
+      {
+       "at": 0.4,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "doc": {
+    "img": "docs/k/boats.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Building_boats_on_Lake_Bennett,_British_Columbia,_1898_(CURTIS_722).jpeg",
+    "caption": "BUILDING BOATS AT LAKE BENNETT, 1898",
+    "credit": "Asahel Curtis, 1898. Public domain",
+    "at": 0.12
+   },
+   "s": [
+    138,
+    139
+   ],
+   "day": 41
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "lake",
+   "time": "dusk",
+   "ice": 1,
+   "chars": [
+    {
+     "id": "eli",
+     "x": 700,
+     "emotion": "angry",
+     "pose": "push"
+    },
+    {
+     "id": "tom",
+     "x": 1240,
+     "emotion": "angry",
+     "pose": "push",
+     "face": -0.7
+    }
+   ],
+   "lower_third": {
+    "name": "TOM",
+    "sub": "MY PARTNER",
+    "at": "top"
+   },
+   "labels": [
+    {
+     "text": "WHIPSAW",
+     "at": "saw",
+     "x": 960,
+     "y": 300,
+     "color": "cream"
+    }
+   ],
+   "s": [
+    140
+   ],
+   "day": 41
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "eli",
+    "title": "NOT TALKING",
+    "emotion": "angry",
+    "at": "speaking"
+   },
+   "right": {
+    "who": "tom",
+    "title": "NOT TALKING",
+    "emotion": "angry",
+    "at": "second"
+   },
+   "s": [
+    141
+   ],
+   "day": 41
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "lake",
+   "time": "day",
+   "ice": 1,
+   "emotion": "embarrassed",
+   "side": "left",
+   "labels": [
+    {
+     "text": "OVER A SAW",
+     "at": "saw",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    142
+   ],
+   "day": 41
+  },
+  {
+   "kind": "title",
+   "text": "DAY 71",
+   "diary": {
+    "day": 71,
+    "date": "MAY 29, 1898",
+    "note": "The ice broke! GO!"
+   },
+   "min": 3.4,
+   "s": [
+    143,
+    144
+   ],
+   "day": 71
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "lake",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 760,
+     "emotion": "excited",
+     "pose": "celebrate",
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
+    },
+    {
+     "id": "tom",
+     "x": 1240,
+     "emotion": "excited",
+     "face": -0.7
+    }
+   ],
+   "labels": [
+    {
+     "text": "GO!",
+     "at": "breaks",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    145,
+    146
+   ],
+   "day": 71
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1520,
+     "emotion": "excited",
+     "pose": "present_left",
+     "beats": [
+      {
+       "at": 0.4,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "doc": {
+    "img": "docs/k/bennett.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Bennett_on_Bennett_Lake,_British_Columbia,_May_30,_1898_(HEGG_415).jpeg",
+    "caption": "LAKE BENNETT, MAY 30, 1898",
+    "credit": "Eric A. Hegg, 1898. Public domain",
+    "at": 0.12
+   },
+   "s": [
+    147
+   ],
+   "day": 71
+  },
+  {
+   "kind": "title",
+   "s": [
+    148
+   ],
+   "text": "Here's a number.",
+   "day": 71
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "BENNETT",
+     "x": 1450,
+     "y": 860
+    },
+    {
+     "name": "MILES CANYON",
+     "x": 1100,
+     "y": 600
+    },
+    {
+     "name": "DAWSON",
+     "x": 480,
+     "y": 260
+    }
+   ],
+   "vehicle": "ship",
+   "at": "river",
+   "labels": [
+    {
+     "text": "560 MILES",
+     "at": "sixty",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    149
+   ],
+   "day": 71
+  },
+  {
+   "kind": "closeup",
+   "who": "tom",
+   "set": "mountain",
+   "variant": "river",
+   "time": "dusk",
+   "emotion": "nervous",
+   "side": "right",
+   "labels": [
+    {
+     "text": "MILES CANYON",
+     "at": "Miles",
+     "color": "sky"
+    }
+   ],
+   "s": [
+    150
+   ],
+   "day": 71
+  },
+  {
+   "kind": "title",
+   "text": "DAY 74",
+   "diary": {
+    "day": 74,
+    "date": "JUNE 1898",
+    "note": "I can hear the canyon."
+   },
+   "min": 3.4,
+   "s": [
+    151,
+    152
+   ],
+   "day": 74
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "river",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 960,
+     "emotion": "shocked",
+     "pose": "stressed",
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "WHITE HORSE RAPIDS",
+     "at": "White",
+     "color": "sky"
+    }
+   ],
+   "s": [
+    153
+   ],
+   "day": 74
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1520,
+     "emotion": "nervous",
+     "pose": "present_left",
+     "beats": [
+      {
+       "at": 0.4,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "doc": {
+    "img": "docs/k/canyon.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Small_boat_navigating_the_upper_end_of_Miles_Canyon_on_the_Yukon_River,_Yukon_Territory,_1898_(HEGG_359).jpeg",
+    "caption": "A SMALL BOAT ENTERS MILES CANYON, 1898",
+    "credit": "Eric A. Hegg, 1898. Public domain",
+    "at": 0.12
+   },
+   "s": [
+    154
+   ],
+   "day": 74
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 150,
+    "at": "hundred"
+   },
+   "caption": "BOATS WRECKED THAT SPRING",
+   "icon": "warning",
+   "s": [
+    155,
+    156
+   ],
+   "day": 74
+  },
+  {
+   "kind": "wide",
+   "set": "mountain",
+   "variant": "river",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1400,
+     "emotion": "thinking",
+     "pose": "point",
+     "face": -0.8,
+     "beats": [
+      {
+       "at": 0.6,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "labels": [
+    {
+     "text": "TRAMWAY",
+     "at": "tramway",
+     "x": 700,
+     "y": 330,
+     "color": "gold"
+    },
+    {
+     "text": "SAFE",
+     "at": "safe",
+     "x": 700,
+     "y": 560,
+     "color": "lime"
+    }
+   ],
+   "s": [
+    157,
+    158
+   ],
+   "day": 74
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "river",
+   "time": "day",
+   "emotion": "worried",
+   "side": "right",
+   "labels": [
+    {
+     "text": "$31 LEFT",
+     "at": "thirty",
+     "color": "red"
+    }
+   ],
+   "s": [
+    159,
+    160
+   ],
+   "day": 74
+  },
+  {
+   "kind": "title",
+   "s": [
+    161
+   ],
+   "text": "So here's your last choice.",
+   "day": 74
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "eli",
+    "title": "SHOOT RAPIDS",
+    "emotion": "excited",
+    "at": "shoot"
+   },
+   "right": {
+    "who": "eli",
+    "title": "PAY TRAMWAY",
+    "emotion": "worried",
+    "at": "pay"
+   },
+   "s": [
+    162,
+    163
+   ],
+   "day": 74
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "eli",
+    "title": "",
+    "emotion": "excited",
+    "at": 0.0
+   },
+   "right": {
+    "who": "eli",
+    "title": "",
+    "emotion": "worried",
+    "at": 0.0
+   },
+   "hold": 4.5,
+   "decision": {
+    "n": 3,
+    "a": "SHOOT THE RAPIDS",
+    "b": "PAY THE TRAMWAY"
+   },
+   "day": 74
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "mountain",
+   "variant": "river",
+   "time": "dusk",
+   "emotion": "sad",
+   "side": "left",
+   "labels": [
+    {
+     "text": "MONEY: GONE",
+     "at": "gone",
+     "color": "red"
+    }
+   ],
+   "s": [
+    164,
+    165
+   ],
+   "day": 74
+  },
+  {
+   "kind": "walk",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "emotion": "smile"
+    }
+   ],
+   "s": [
+    166
+   ],
+   "day": 74
+  },
+  {
+   "kind": "title",
+   "text": "DAY 92",
+   "diary": {
+    "day": 92,
+    "date": "JUNE 1898",
+    "note": "DAWSON CITY!!"
+   },
+   "min": 3.4,
+   "s": [
+    167,
+    168
+   ],
+   "day": 92
+  },
+  {
+   "kind": "skyline",
+   "time": "day",
+   "tag": "DAWSON CITY · 1898",
+   "labels": [
+    {
+     "text": "18,000 PEOPLE",
+     "at": "eighteen",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    169,
+    170
+   ],
+   "day": 92
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1520,
+     "emotion": "excited",
+     "pose": "present_left",
+     "beats": [
+      {
+       "at": 0.4,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "doc": {
+    "img": "docs/k/dawson.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Front_St,_Dawson,_Yukon_Territory,_June_1898_(HEGG_400).jpeg",
+    "caption": "FRONT STREET, DAWSON CITY, JUNE 1898",
+    "credit": "Eric A. Hegg, 1898. Public domain",
+    "at": 0.12
+   },
+   "s": [
+    171
+   ],
+   "day": 92
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "street",
+   "time": "day",
+   "emotion": "thinking",
+   "side": "right",
+   "labels": [
+    {
+     "text": "NO GOLD MINE?",
+     "at": "nobody",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    172
+   ],
+   "day": 92
+  },
+  {
+   "kind": "title",
+   "s": [
+    173
+   ],
+   "text": "Here's why.",
+   "day": 92
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "letter",
+     "title": "AUGUST 1896",
+     "text": "GOLD ON RABBIT CREEK",
+     "at": 0.06
+    },
+    {
+     "type": "photo",
+     "text": "BONANZA CREEK",
+     "at": "Bonanza"
+    }
+   ],
+   "s": [
+    174,
+    175
+   ],
+   "day": 92
+  },
+  {
+   "kind": "table",
+   "items": [
+    {
+     "type": "contract",
+     "title": "BONANZA CREEK",
+     "text": "ALL CLAIMS TAKEN",
+     "at": 0.05,
+     "stamp": {
+      "text": "CLAIMED",
+      "at": "claimed"
+     }
+    }
+   ],
+   "s": [
+    176
+   ],
+   "day": 92
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 0,
+    "to": 10000,
+    "at": "thousand"
+   },
+   "caption": "CLAIMS RECORDED BY JULY 1898",
+   "icon": "lock",
+   "s": [
+    177
+   ],
+   "day": 92
+  },
+  {
+   "kind": "chart",
+   "board": "chalk",
+   "who": "eli",
+   "chart": {
+    "type": "line",
+    "values": [
+     3,
+     2,
+     1,
+     0
+    ],
+    "labels": [
+     "1896",
+     "1897",
+     "1898",
+     "LATE 1898"
+    ],
+    "title": "GOOD GROUND LEFT",
+    "trend": "down",
+    "show_values": false,
+    "at": "best"
+   },
+   "s": [
+    178,
+    179
+   ],
+   "day": 92
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "eli",
+    "title": "TRAMWAY: SAFE",
+    "emotion": "calm",
+    "at": "tramway"
+   },
+   "right": {
+    "who": "eli",
+    "title": "RAPIDS: RICHER",
+    "emotion": "happy",
+    "at": "rapids"
+   },
+   "s": [
+    180,
+    181
+   ],
+   "day": 92
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "street",
+   "time": "dusk",
+   "emotion": "sad",
+   "side": "left",
+   "stamp": {
+    "text": "TOO LATE",
+    "at": "lost"
+   },
+   "s": [
+    182,
+    183
+   ],
+   "day": 92
+  },
+  {
+   "kind": "title",
+   "text": "DAY 95",
+   "diary": {
+    "day": 95,
+    "date": "JUNE 1898",
+    "note": "Who's getting rich here?"
+   },
+   "min": 3.4,
+   "s": [
+    184
+   ],
+   "day": 95
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "time": "day",
+   "shop": "HOTEL",
+   "chars": [
+    {
+     "id": "belinda",
+     "x": 760,
+     "emotion": "confident",
+     "pose": "hips"
+    },
+    {
+     "id": "eli",
+     "x": 1300,
+     "emotion": "thinking",
+     "pose": "idle",
+     "face": -0.7
+    }
+   ],
+   "lower_third": {
+    "name": "BELINDA MULROONEY",
+    "sub": "MERCHANT AND HOTEL OWNER",
+    "at": "rich"
+   },
+   "s": [
+    185
+   ],
+   "day": 95
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 1520,
+     "emotion": "smile",
+     "pose": "present_left",
+     "beats": [
+      {
+       "at": 0.4,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "doc": {
+    "img": "docs/k/mulrooney.jpg",
+    "url": "https://commons.wikimedia.org/wiki/File:Miss_Mulrooney.jpg",
+    "caption": "'MARY'S PLACE', BONANZA CREEK, c. 1898",
+    "credit": "Unknown photographer. Public domain",
+    "at": 0.12
+   },
+   "s": [
+    186
+   ],
+   "day": 95
+  },
+  {
+   "kind": "closeup",
+   "who": "belinda",
+   "set": "street",
+   "time": "day",
+   "emotion": "smug",
+   "side": "left",
+   "labels": [
+    {
+     "text": "NO GOLD PAN",
+     "at": "pan",
+     "color": "gold"
+    }
+   ],
+   "s": [
+    187
+   ],
+   "day": 95
+  },
+  {
+   "kind": "icon",
+   "time": "day",
+   "icons": [
+    {
+     "name": "shopping",
+     "label": "CLOTH",
+     "at": "cloth",
+     "text": "CLOTH",
+     "top": "SOLD"
+    },
+    {
+     "name": "heart",
+     "label": "HOT WATER BOTTLES",
+     "at": "bottles"
+    },
+    {
+     "name": "gift",
+     "label": "SILK UNDERWEAR",
+     "at": "silk"
+    }
+   ],
+   "s": [
+    188
+   ],
+   "day": 95
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "time": "dusk",
+   "shop": "FAIRVIEW",
+   "chars": [
+    {
+     "id": "belinda",
+     "x": 960,
+     "emotion": "smug",
+     "pose": "present",
+     "beats": [
+      {
+       "at": 0.55,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "props": [
+    {
+     "icon": "house",
+     "x": 420,
+     "y": 780,
+     "s": 0.6,
+     "at": "hotel"
+    },
+    {
+     "icon": "moneybag",
+     "x": 1500,
+     "y": 780,
+     "s": 0.6,
+     "at": "meals"
+    }
+   ],
+   "s": [
+    189,
+    190
+   ],
+   "day": 95
+  },
+  {
+   "kind": "title",
+   "text": "DAY 98",
+   "diary": {
+    "day": 98,
+    "date": "JUNE 1898",
+    "note": "Selling my flour."
+   },
+   "min": 3.4,
+   "s": [
+    191
+   ],
+   "day": 98
+  },
+  {
+   "kind": "wide",
+   "set": "street",
+   "time": "day",
+   "shop": "MARKET",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 760,
+     "emotion": "smug",
+     "pose": "present"
+    },
+    {
+     "id": "miner",
+     "x": 1300,
+     "emotion": "greedy",
+     "face": -0.7
+    }
+   ],
+   "labels": [
+    {
+     "text": "SOLD!",
+     "at": "food",
+     "x": 960,
+     "y": 300,
+     "color": "lime"
+    }
+   ],
+   "s": [
+    192,
+    193
+   ],
+   "day": 98
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "eli",
+    "title": "FLOUR: $$$",
+    "emotion": "happy",
+    "at": "flour"
+   },
+   "right": {
+    "who": "eli",
+    "title": "A CLAIM: $0",
+    "emotion": "sad",
+    "at": "claim"
+   },
+   "s": [
+    194
+   ],
+   "day": 98
+  },
+  {
+   "kind": "title",
+   "text": "DAY 100",
+   "diary": {
+    "day": 100,
+    "date": "JUNE 27, 1898",
+    "note": "Alive. No gold."
+   },
+   "min": 3.4,
+   "s": [
+    195,
+    196
+   ],
+   "day": 100
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "street",
+   "time": "dusk",
+   "emotion": "smile",
+   "side": "left",
+   "labels": [
+    {
+     "text": "ALIVE",
+     "at": "alive",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    197,
+    198
+   ],
+   "day": 100
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "street",
+   "time": "dusk",
+   "emotion": "sad",
+   "side": "right",
+   "s": [
+    199
+   ],
+   "day": 100
+  },
+  {
+   "kind": "chart",
+   "board": "chalk",
+   "who": "eli",
+   "chart": {
+    "type": "bar",
+    "values": [
+     100000,
+     30000,
+     4000,
+     300
+    ],
+    "labels": [
+     "SET OFF",
+     "REACHED",
+     "FOUND GOLD",
+     "RICH"
+    ],
+    "title": "THE KLONDIKE IN NUMBERS",
+    "show_values": false,
+    "highlight": 2,
+    "at": "four"
+   },
+   "s": [
+    200,
+    201
+   ],
+   "day": 100
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "DAWSON",
+     "x": 1400,
+     "y": 520
+    },
+    {
+     "name": "NOME",
+     "x": 420,
+     "y": 440
+    }
+   ],
+   "vehicle": "ship",
+   "at": "Nome",
+   "labels": [
+    {
+     "text": "8,000 IN A WEEK",
+     "at": "eight",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    202
+   ],
+   "day": 100
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "idle"
+    }
+   ],
+   "score": {
+    "rows": [
+     {
+      "k": "DAYS SURVIVED",
+      "v": "100 / 100",
+      "at": "survived"
+     },
+     {
+      "k": "GOLD FOUND",
+      "v": "$0",
+      "at": "Gold"
+     },
+     {
+      "k": "PARTNERS LEFT",
+      "v": "0",
+      "at": "Partners"
+     }
+    ],
+    "total": 44,
+    "at": "Final"
+   },
+   "s": [
+    203,
+    208
+   ],
+   "day": 100
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "void",
+   "time": "day",
+   "emotion": "happy",
+   "pose": "point",
+   "side": "left",
+   "labels": [
+    {
+     "text": "YOUR SCORE?",
+     "at": "score",
+     "color": "gold"
+    }
+   ],
+   "beats": [
+    {
+     "at": 0.6,
+     "pose": "idle"
+    }
+   ],
+   "s": [
+    209
+   ],
+   "day": 100
+  },
+  {
+   "kind": "versus",
+   "left": {
+    "who": "eli",
+    "title": "A",
+    "emotion": "happy",
+    "at": "three"
+   },
+   "right": {
+    "who": "eli",
+    "title": "B",
+    "emotion": "smug",
+    "at": "comments"
+   },
+   "s": [
+    210
+   ],
+   "day": 100
+  },
+  {
+   "kind": "wide",
+   "set": "home",
+   "wall": "teal",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "wave",
+     "beats": [
+      {
+       "at": 0.55,
+       "pose": "idle"
+      }
+     ]
+    }
+   ],
+   "s": [
+    211
+   ],
+   "day": 100
+  },
+  {
+   "kind": "map",
+   "places": [
+    {
+     "name": "MISSOURI",
+     "x": 1500,
+     "y": 600
+    },
+    {
+     "name": "OREGON",
+     "x": 380,
+     "y": 380
+    }
+   ],
+   "vehicle": "car",
+   "at": "Oregon",
+   "labels": [
+    {
+     "text": "NEXT: OREGON TRAIL",
+     "at": "Oregon",
+     "x": 960,
+     "y": 820,
+     "color": "lime"
+    }
+   ],
+   "s": [
+    212
+   ],
+   "day": 100
+  }
+ ]
+}

@@ -3,13 +3,11 @@ import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {C, DocItem, F} from './types';
 import {lerp, life, outBack, prog} from './anim';
 
-// C. a real public-domain document, pinned into the drawn world with a "REAL" stamp
+// C. a real public-domain document, pinned into the drawn world (no stamp: user, 2026-11-29)
 export const Doc: React.FC<{it: DocItem; t: number}> = ({it, t}) => {
   const k = life(t, it.t0, it.t1, 0.35, 0.3);
   const enter = outBack(prog(t, it.t0, 0.55), 1.4);
   const kb = lerp(1.0, 1.08, prog(t, it.t0, it.t1 - it.t0));
-  const st = prog(t, it.t0 + 0.7, 0.25);
-  const stampScale = st <= 0 ? 0 : lerp(2.4, 1, outBack(st, 1.2));
   // frame follows the picture's shape so portraits are not cropped
   const ar = it.ar ?? 1.4, pw = Math.min(1000, 680 * ar), ph = pw / ar;
   const fw = pw + 44, fh = ph + 44 + 96, cx = 680, cy = 520;
@@ -33,11 +31,6 @@ export const Doc: React.FC<{it: DocItem; t: number}> = ({it, t}) => {
         {/* tape */}
         <div style={{position: 'absolute', left: fw / 2 - 70, top: -26, width: 140, height: 46, background: 'rgba(242,193,78,0.75)',
           transform: 'rotate(3deg)', border: '2px solid rgba(0,0,0,0.15)'}} />
-        {st > 0 ? (
-          <div style={{position: 'absolute', right: -40, top: 40, transform: `rotate(-14deg) scale(${stampScale})`, opacity: Math.min(1, st * 2),
-            border: `8px solid ${C.red}`, borderRadius: 14, padding: '6px 26px', fontFamily: F.marker, fontSize: 84, color: C.red,
-            background: 'rgba(255,246,220,0.85)', letterSpacing: 4}}>REAL</div>
-        ) : null}
       </div>
     </AbsoluteFill>
   );

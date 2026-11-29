@@ -45,6 +45,9 @@ jobs:
           if [ "${{ inputs.stills_only }}" = "true" ]; then python -m engine stills $P; else python -m engine render $P && python -m engine audio $P; fi
       - name: overlay timeline
         run: python tools/overlays.py videos/${{ inputs.slug }}
+      - name: overlay sounds (page flips, countdown, score)
+        if: inputs.stills_only != 'true'
+        run: python tools/ovl_sfx.py videos/${{ inputs.slug }}
       - name: overlay stills (check)
         if: inputs.stills_only == 'true'
         working-directory: overlay
