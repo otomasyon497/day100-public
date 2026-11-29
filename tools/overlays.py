@@ -28,7 +28,8 @@ for sh in tl.shots:
     if sp.get("day") and (not days or days[-1]["day"] != sp["day"]): days.append({"t": t0, "day": sp["day"]})
     if sp.get("doc"):
         dc = sp["doc"]; im = skia.Image.open(str(OVL / "public" / dc["img"]))
-        items.append(dict(type="doc", t0=min(cue(sh, dc.get("at"), .1), t0 + .5),  # never an empty frame before the photo t1=t1, img=dc["img"], caption=dc["caption"], credit=dc["credit"],
+        # doc t0 never later than 0.5 s into the shot: no empty frame before the photo (review 2026-11-29)
+        items.append(dict(type="doc", t0=min(cue(sh, dc.get("at"), .1), t0 + .5), t1=t1, img=dc["img"], caption=dc["caption"], credit=dc["credit"],
                           ar=round(im.width() / im.height(), 4)))
     if sp.get("today"):
         td = sp["today"]; a = cue(sh, td.get("at"), .3); items.append(dict(type="today", t0=a, t1=min(t1, a + 4.0), then=td["then"], now=td["now"], year=str(story.get("year", 1849))))
