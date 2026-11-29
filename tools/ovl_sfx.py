@@ -32,6 +32,10 @@ for it in d["items"]:
         put(popfx(300), a + .25, .6); put(popfx(420), a + .45, .6)
         for k in range(3): put(tick(), c0 + k * step, 1.0); put(popfx(700), c0 + k * step, .25)
         put(ding(), c0 + 3 * step, .6)
+    elif it["type"] == "thennow":
+        put(whoosh(.35), a, .5); put(thud(False), a + .45, .5); put(whoosh(.35), it["tB"], .5); put(ding(), it["tB"] + .45, .4)
+    elif it["type"] == "endcard":
+        put(whoosh(.5), a + .1, .5); put(ding(), a + .6, .5)
     elif it["type"] == "score":
         for r in it["rows"]: put(popfx(380), r["t"], .6)
         for k in range(12): put(tick(), it["tTotal"] + k * .1, .5)

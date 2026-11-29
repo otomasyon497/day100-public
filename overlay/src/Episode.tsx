@@ -7,6 +7,8 @@ import {Today} from './Today';
 import {Decision} from './Decision';
 import {Diary} from './Diary';
 import {Score} from './Score';
+import {ThenNow} from './ThenNow';
+import {EndCard} from './EndCard';
 
 // fonts from the engine (OFL / Apache 2.0), loaded before the first frame
 const FONTS: [string, string][] = [
@@ -35,6 +37,8 @@ export const Episode: React.FC<Props> = (p) => {
           case 'decision': return <Decision key={k} it={it} t={t} />;
           case 'diary': return <Diary key={k} it={it} t={t} />;
           case 'score': return <Score key={k} it={it} t={t} />;
+          case 'thennow': return <ThenNow key={k} it={it} t={t} />;
+          case 'endcard': return <EndCard key={k} it={it} t={t} />;
           default: return null;
         }
       })}

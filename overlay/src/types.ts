@@ -11,7 +11,9 @@ export type ScoreItem = {
   tTotal: number;
   rows: {k: string; v: string; t: number}[];
 };
-export type Item = DocItem | TodayItem | DecisionItem | DiaryItem | ScoreItem;
+export type ThenNowItem = {type: 'thennow'; t0: number; t1: number; tB: number; a: string; b: string; la: string; lb: string; caption: string; credit: string};
+export type EndCardItem = {type: 'endcard'; t0: number; t1: number; img: string; title: string; sub: string};
+export type Item = DocItem | TodayItem | DecisionItem | DiaryItem | ScoreItem | ThenNowItem | EndCardItem;
 
 export type Props = {
   fps: number;

@@ -3232,6 +3232,112 @@
    "day": 100
   },
   {
+   "kind": "title",
+   "s": [
+    203
+   ],
+   "text": "So what's there today?",
+   "day": 100
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 960,
+     "emotion": "calm",
+     "pose": "idle"
+    }
+   ],
+   "thennow": {
+    "a": "docs/k/dawson.jpg",
+    "b": "docs/k/dawson_today.jpg",
+    "la": "1898",
+    "lb": "TODAY",
+    "at": 0.05,
+    "at_b": "same",
+    "caption": "DAWSON CITY, YUKON",
+    "credit": "Left: Eric A. Hegg, 1898, public domain. Right: Arthur Chapman, CC BY 2.0"
+   },
+   "s": [
+    204,
+    205
+   ],
+   "day": 100
+  },
+  {
+   "kind": "counter",
+   "value": {
+    "from": 18000,
+    "to": 1500,
+    "at": "fifteen"
+   },
+   "caption": "PEOPLE IN DAWSON TODAY",
+   "icon": "house",
+   "compare": {
+    "text": "STREETS: STILL DIRT",
+    "icon": "warning",
+    "at": "dirt"
+   },
+   "s": [
+    206
+   ],
+   "day": 100
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 960,
+     "emotion": "calm",
+     "pose": "idle"
+    }
+   ],
+   "thennow": {
+    "a": "docs/k/chilkoot.jpg",
+    "b": "docs/k/chilkoot_today.jpg",
+    "la": "1898",
+    "lb": "TODAY",
+    "at": 0.05,
+    "at_b": "hikers",
+    "caption": "THE CHILKOOT TRAIL",
+    "credit": "Left: George G. Cantwell, 1898. Right: National Park Service. Both public domain"
+   },
+   "s": [
+    207,
+    208
+   ],
+   "day": 100
+  },
+  {
+   "kind": "walk",
+   "set": "mountain",
+   "variant": "trail",
+   "time": "day",
+   "chars": [
+    {
+     "id": "eli",
+     "emotion": "happy"
+    }
+   ],
+   "labels": [
+    {
+     "text": "FOR FUN?!",
+     "at": "fun",
+     "color": "lime"
+    }
+   ],
+   "s": [
+    209
+   ],
+   "day": 100
+  },
+  {
    "kind": "wide",
    "set": "void",
    "time": "dusk",
@@ -3265,8 +3371,8 @@
     "at": "Final"
    },
    "s": [
-    203,
-    208
+    210,
+    215
    ],
    "day": 100
   },
@@ -3292,7 +3398,7 @@
     }
    ],
    "s": [
-    209
+    216
    ],
    "day": 100
   },
@@ -3312,7 +3418,7 @@
     }
    ],
    "s": [
-    210
+    217
    ],
    "day": 100
   },
@@ -3336,7 +3442,7 @@
     }
    ],
    "s": [
-    211
+    218
    ],
    "day": 100
   },
@@ -3366,8 +3472,48 @@
     }
    ],
    "s": [
-    212
+    219
    ],
+   "day": 100
+  },
+  {
+   "kind": "closeup",
+   "who": "eli",
+   "set": "home",
+   "wall": "teal",
+   "time": "dusk",
+   "emotion": "happy",
+   "pose": "point",
+   "side": "left",
+   "beats": [
+    {
+     "at": 0.7,
+     "pose": "idle"
+    }
+   ],
+   "s": [
+    220
+   ],
+   "day": 100
+  },
+  {
+   "kind": "wide",
+   "set": "void",
+   "time": "dusk",
+   "chars": [
+    {
+     "id": "eli",
+     "x": 960,
+     "emotion": "smile",
+     "pose": "idle"
+    }
+   ],
+   "hold": 12,
+   "endcard": {
+    "img": "docs/k/prev.png",
+    "title": "I Survived 100 Days in the 1849 Gold Rush",
+    "sub": "WATCH THIS ONE NEXT"
+   },
    "day": 100
   }
  ]

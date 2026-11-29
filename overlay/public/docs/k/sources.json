@@ -14,11 +14,6 @@
   "url": "https://commons.wikimedia.org/wiki/File:Soapy_Smith_1898c.jpg",
   "lic": "Public domain"
  },
- "deadhorse": {
-  "title": "File:Dead horses on White Pass Trail, 1898 (MOHAI 7248).jpg",
-  "url": "https://commons.wikimedia.org/wiki/File:Dead_horses_on_White_Pass_Trail,_1898_(MOHAI_7248).jpg",
-  "lic": "Public domain"
- },
  "stairs": {
   "title": "File:Scales and summit of Chilkoot Pass, 1898 (MOHAI 7249).jpg",
   "url": "https://commons.wikimedia.org/wiki/File:Scales_and_summit_of_Chilkoot_Pass,_1898_(MOHAI_7249).jpg",
@@ -53,5 +48,15 @@
   "title": "File:Miss Mulrooney.jpg",
   "url": "https://commons.wikimedia.org/wiki/File:Miss_Mulrooney.jpg",
   "lic": "Public domain"
+ },
+ "dawson_today": {
+  "title": "File:Main Street of Dawson City, Yukon (3900543650).jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:Main_Street_of_Dawson_City,_Yukon_(3900543650).jpg",
+  "lic": "CC BY 2.0, Arthur Chapman"
+ },
+ "chilkoot_today": {
+  "title": "File:On the trail (3be7d867-1dd8-b71b-0b5a-065bc3d5ad15).jpg",
+  "url": "https://commons.wikimedia.org/wiki/File:On_the_trail_(3be7d867-1dd8-b71b-0b5a-065bc3d5ad15).jpg",
+  "lic": "Public domain, NPS"
  }
 }

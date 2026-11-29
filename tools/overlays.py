@@ -23,7 +23,7 @@ def cue(sh, at, default=0.0):
 
 for sh in tl.shots:
     sp = sh["spec"]; t0, t1 = round(sh["t0"], 3), round(sh["t1"], 3)
-    if sp.get("kind") in HIDE_KINDS or sp.get("doc") or sp.get("score"): hide.append([t0, t1])
+    if sp.get("kind") in HIDE_KINDS or sp.get("doc") or sp.get("score") or sp.get("thennow") or sp.get("endcard"): hide.append([t0, t1])
     # engine labels in the top slots (0 and 3) on the right half sit under the HUD (v3 render: "MY GOLD", "YOUR SCORE?"):
     # the HUD steps aside while such a label is on screen
     elif sp.get("labels") and sp.get("kind") != "map":
@@ -43,6 +43,12 @@ for sh in tl.shots:
         dd = sp["decision"]; items.append(dict(type="decision", t0=t0, t1=t1, n=dd["n"], a=dd["a"], b=dd["b"]))
     if sp.get("diary"):
         dy = sp["diary"]; items.append(dict(type="diary", t0=t0, t1=t1, day=dy["day"], date=dy["date"], note=dy["note"]))
+    if sp.get("thennow"):
+        tn = sp["thennow"]
+        items.append(dict(type="thennow", t0=cue(sh, tn.get("at"), .1), t1=t1, tB=cue(sh, tn.get("at_b"), .45), a=tn["a"], b=tn["b"],
+                          la=tn.get("la", "THEN"), lb=tn.get("lb", "TODAY"), caption=tn.get("caption", ""), credit=tn.get("credit", "")))
+    if sp.get("endcard"):
+        ec = sp["endcard"]; items.append(dict(type="endcard", t0=t0, t1=t1, img=ec["img"], title=ec["title"], sub=ec.get("sub", "WATCH THIS ONE NEXT")))
     if sp.get("score"):
         sc = sp["score"]
         items.append(dict(type="score", t0=t0, t1=t1, total=sc["total"], tTotal=cue(sh, sc.get("at"), .8),
