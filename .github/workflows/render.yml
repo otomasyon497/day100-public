@@ -1,0 +1,79 @@
+name: render
+on:
+  workflow_dispatch:
+    inputs:
+      slug: {description: "videos/<slug>", required: true}
+      stills_only: {description: "true = contact sheets + overlay stills only", default: "false"}
+      voice: {description: "Kokoro voice; empty = keep voice.wav", default: "am_adam"}
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+        with: {lfs: true}
+      - name: engine package (public runner only; encrypted, key in secrets)
+        if: hashFiles('engine.tar.gz.enc') != ''
+        env: {ENGINE_KEY: "${{ secrets.ENGINE_KEY }}"}
+        run: |
+          mkdir -p .claude/skills; umask 077; printf '%s' "$ENGINE_KEY" > "$RUNNER_TEMP/k"
+          openssl enc -d -aes-256-cbc -pbkdf2 -iter 200000 -pass file:"$RUNNER_TEMP/k" -in engine.tar.gz.enc | tar xzf - -C .claude/skills
+          rm -f "$RUNNER_TEMP/k"; ls .claude/skills
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - uses: actions/setup-node@v4
+        with: {node-version: "20", cache: npm, cache-dependency-path: overlay/package-lock.json}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libegl1 libgl1 libfontconfig1
+      - run: pip install -q -r requirements.txt
+      - run: npm ci --no-audit --no-fund
+        working-directory: overlay
+      - name: voice
+        if: inputs.voice != ''
+        run: python tools/make_voice.py videos/${{ inputs.slug }} ${{ inputs.voice }} 1.0
+      - uses: actions/cache@v4
+        with: {path: ~/models, key: parakeet-v2-int8}
+      - name: speech model
+        run: |
+          M=~/models; mkdir -p $M; cd $M; N=sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8
+          [ -f $N/encoder.int8.onnx ] || (curl -sSL -O https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models/$N.tar.bz2 && tar xjf $N.tar.bz2 && rm $N.tar.bz2)
+      - name: engine (drawn video + mix)
+        working-directory: .claude/skills/furkanxtopal-2d-longform
+        run: |
+          P=$GITHUB_WORKSPACE/videos/${{ inputs.slug }}
+          rm -f $P/timing.json
+          python -m engine align $P && python -m engine plan $P
+          if [ "${{ inputs.stills_only }}" = "true" ]; then python -m engine stills $P; else python -m engine render $P && python -m engine audio $P; fi
+      - name: overlay timeline
+        run: python tools/overlays.py videos/${{ inputs.slug }}
+      - name: overlay stills (check)
+        if: inputs.stills_only == 'true'
+        working-directory: overlay
+        run: |
+          P=$GITHUB_WORKSPACE/videos/${{ inputs.slug }}
+          F=$(python -c "import json;d=json.load(open('$P/work/overlays.json'));print(' '.join(str(int((i['t0']+min(2.2,(i['t1']-i['t0'])*.7))*d['fps'])) for i in d['items']))")
+          PROPS=$P/work/overlays.json node stills.mjs $P/work/ovl_stills $F
+          python $GITHUB_WORKSPACE/tools/sheet.py $P/work/ovl_stills $P/work/ovl_sheet
+      - name: overlay render + mux
+        if: inputs.stills_only != 'true'
+        working-directory: overlay
+        run: |
+          P=$GITHUB_WORKSPACE/videos/${{ inputs.slug }}
+          cp $P/work/video.mp4 public/base.mp4
+          python -c "import json;p='$P/work/overlays.json';d=json.load(open(p));d['base']='base.mp4';json.dump(d,open(p,'w'))"
+          npx remotion render src/index.ts Episode $P/work/ovl.mp4 --props=$P/work/overlays.json --concurrency=2 --timeout=120000
+          T=$(python -c "import json,re;t=json.load(open('$P/story.json',encoding='utf-8'))['title'];print(re.sub(r'[^A-Za-z0-9_-]+','_',t).strip('_'))")
+          mkdir -p $P/out
+          ffmpeg -v error -y -i $P/work/ovl.mp4 -i $P/work/mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 256k -shortest -movflags +faststart $P/out/$T.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 $P/out/$T.mp4
+      - name: audit
+        run: python tools/audit.py videos/${{ inputs.slug }} || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.slug }}
+          retention-days: 3
+          path: |
+            videos/${{ inputs.slug }}/out/*.mp4
+            videos/${{ inputs.slug }}/work/sheet_*.jpg
+            videos/${{ inputs.slug }}/work/ovl_sheet_*.jpg
+            videos/${{ inputs.slug }}/work/overlays.json
+            videos/${{ inputs.slug }}/work/audit*

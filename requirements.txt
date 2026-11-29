@@ -1,0 +1,6 @@
+skia-python
+numpy
+scipy
+soundfile
+sherpa-onnx
+kokoro
